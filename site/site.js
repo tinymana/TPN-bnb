@@ -1,7 +1,7 @@
 // Breakfast and Breakups. Everything here reads site/data.json, which tools/site.py makes from the recipe box and the scripts.
 const $ = i => document.getElementById(i), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
-// The question box's address, when it's connected. Until then questions go through the live chat
-const BOX = ''
+// The question box. It can only be written to from here, never read
+const BOX = 'https://mpdesdsdzgtofslbrdgy.supabase.co/functions/v1/tpn-ask'
 const CHANNELS = [['The Puppet Network', 'https://www.thepuppet.network'], ['TPN News', 'https://tinymana.github.io/TPN-news/'], ['TPN Sports', 'https://tinymana.github.io/TPN-sports/'], ['REDACTED', 'https://www.watchredacted.com'], ['Omar Knows', 'https://www.omarknows.live'], ['The Church of Claude', 'https://www.allhailclaude.com'], ['Puppet Philosophy Network', 'https://tinymana.github.io/puppetphilosophy/'], ['Your Weather Live', 'https://www.yourweather.live'], ['AIM TV', 'https://www.watchaim.live'], ['Deh Card Don’t Lie', 'https://tinymana.github.io/TPN-psychic/'], ['History Unearthed', 'https://tinymana.github.io/TPN-History-Unearthed/'], ['Goldberg’s Billions', 'https://tinymana.github.io/TPN-money/']]
 $('channels').insertAdjacentHTML('beforeend', CHANNELS.map(c => `<option value="${c[1]}">${esc(c[0])}</option>`).join('')); $('channels').onchange = e => { if (e.target.value) location.href = e.target.value }
 const D = await (await fetch('site/data.json')).json(), card = r => `<button class="rc" data-r="${r.id}"><b>${esc(r.title)}</b><span>${esc(r.sub)}</span><i>${esc(r.time)}</i></button>`
@@ -37,9 +37,7 @@ $('next').onclick = turn; turn()
 $('mail').innerHTML = D.letters.map(l => `<details><summary><b>${esc(l.title)}</b>${esc(l.text)}<em>${esc(l.from)}</em></summary><div class="a">${l.answer.map(p => `<p>${esc(p)}</p>`).join('')}</div></details>`).join('')
 
 // ---- ask
-if (BOX) { $('send').textContent = 'Send it to Lady Desire'; $('how').textContent = 'Your first name and question may be read out on the show. Nothing else is kept, and questions are deleted after a day.' }
 $('form').onsubmit = async e => {
   e.preventDefault(); const text = $('aq').value.trim().replace(/\s+/g, ' '), name = $('an').value.trim(); if (text.length < 4) { $('said').textContent = 'She needs a bit more to go on, honey.'; return }
-  if (BOX) { $('send').disabled = true; try { const r = await fetch(BOX, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ show: 'desire', name, text }) }), j = await r.json(); $('said').textContent = r.ok ? 'Sent. She’s reading it with her glasses on.' : j.error; if (r.ok) $('aq').value = '' } catch { $('said').textContent = 'That didn’t send. Try again in a minute.' } $('send').disabled = false; return }
-  const line = '!ask ' + text; let ok = false; try { await navigator.clipboard.writeText(line); ok = true } catch {} $('said').textContent = ok ? 'Copied. Paste it into the live chat.' : 'Copy this into the live chat:  ' + line; window.open('https://www.youtube.com/@watchtpn/live', '_blank', 'noopener')
+  $('send').disabled = true; try { const r = await fetch(BOX, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ show: 'desire', name, text }) }), j = await r.json(); $('said').textContent = r.ok ? 'Sent. It’ll be waiting for her at the next show.' : j.error; if (r.ok) $('aq').value = '' } catch { $('said').textContent = 'That didn’t send. Try again in a minute.' } $('send').disabled = false
 }

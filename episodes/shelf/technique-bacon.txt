@@ -1,0 +1,19 @@
+kind: technique
+title: Start the bacon cold
+panel a = step | 1 | Cold pan, cold bacon | Lay the strips flat in a cold pan. No oil. They can touch. They can't pile up.
+panel b = step | 2 | Bring it up slowly | Turn the heat to medium-low and leave it. The fat melts out before the meat burns. | 8 to 12 min | Medium-low
+panel c = step | 3 | Turn and drain | Turn it when it lets go of the pan. Lift it onto paper when it's browned all over. | | | Browned, edges crisp
+DESIRE (warm; look=cam; act=lean): You want to know the biggest mistake people make with bacon? Same one they make with a new fella. They start out too hot.
+* prop pan
+* show a
+DESIRE (plain; look=card): You put it in a cold pan. I'm serious. Cold pan, cold bacon, and then you turn it on. No oil. It's bringing its own.
+* show b
+* sfx sizzle
+DESIRE (warm; look=card): Medium-low. And now you leave it be. All that fat needs time to come out. You rush it, and it's burnt on the outside and it's chewy in the middle, and you're standing there saying, but it looked so good at the start.
+DESIRE (dry; look=card): I married Ray in five days. I know what I'm talking about.
+* show c
+DESIRE (plain; look=card): It'll tell you when it's ready to turn. It lets go of the pan all by itself. If you're having to pull, it isn't ready, and you need to quit pulling.
+* hide
+* prop none
+DESIRE (tender; look=cam): So if you've met somebody, and it's going slow, and you're worried that slow means no. Honey, slow is how it gets crisp.
+DESIRE (dry; look=cam): And save the drippings. Let them cool, put them in a jar in the fridge. Something good always comes out of a slow start.

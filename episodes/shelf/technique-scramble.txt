@@ -1,0 +1,19 @@
+kind: technique
+title: Take the eggs off early
+panel a = step | 1 | Low and buttery | Melt a tablespoon of butter on low. Pour in beaten eggs with a pinch of salt. | | Low
+panel b = step | 2 | Push, don't chop | Slow strokes, edge to middle, all the way around the pan. | 3 to 4 min | Low | Soft, with no runny egg
+panel c = step | 3 | Off before they're dry | Slide the pan off the heat while the eggs still shine. They'll finish by themselves. Some folks need them cooked firm: the very young, older people, anyone pregnant or ill.
+DESIRE (plain; look=cam; act=lean): Let's talk about knowing when to stop.
+* prop spatula
+* show a
+DESIRE (warm; look=card): Scrambled eggs. Butter in the pan, and the heat down low. Lower than you want. If you can hear those eggs from the next room, it's too high.
+* show b
+DESIRE (plain; look=card): Now you push. Slow. From the edge to the middle, like you're tucking somebody in. Don't chop at them. Nobody ever calmed down because they got chopped at.
+* show c
+DESIRE (stern; look=card; act=point): And here it is. This is the whole lesson. You take them off while they're still shiny. No runny egg, but there's still a gloss on them. Because a hot pan doesn't stop when you stop.
+* hide
+* prop none
+DESIRE (dry; look=cam): You've had that argument. I know you have. You'd won it. It was over. He'd said, you're right. And you said, and another thing.
+DESIRE (warm; look=cam): And there it went. Rubber.
+DESIRE (tender; look=cam): It'll keep cooking without you, sugar. Good things and bad things both. You say your piece, you take it off the heat, and you let it finish by itself.
+DESIRE (plain; look=cam): If you're feeding a little one, or somebody who's pregnant or poorly, you cook them all the way firm. That isn't nagging. That's love with a timer on it.

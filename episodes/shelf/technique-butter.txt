@@ -1,0 +1,20 @@
+kind: technique
+title: How to brown butter
+panel a = step | 1 | Light pan, medium heat | Cut the butter up so it melts evenly. Use a pan with a pale bottom, so you can see the color. | | Medium
+panel b = step | 2 | Let it make noise | It foams and crackles while the water cooks off. Stir the whole time. | 4 to 6 min | Medium
+panel c = step | 3 | Catch it | When it goes quiet, smells of nuts and has gold flecks, pour it into a cool bowl at once. | | | Golden brown
+DESIRE (whisper; look=cam; act=lean): I'm going to show you the thing that makes people ask what your secret is.
+* prop pan
+* show a
+DESIRE (warm; look=card): It's butter. You cut it up, and you melt it on medium, in a pan with a light bottom. You want to see what's going on down there. Same as with people.
+* show b
+* sfx sizzle
+DESIRE (plain; look=card): It's going to make a fuss. It'll foam, it'll spit, it'll carry on. That's only the water leaving. Keep stirring and let it complain.
+* show c
+DESIRE (tender; look=card): And then it goes quiet. And you lean in, because the quiet is the part that matters. You'll see gold at the bottom, and it'll smell like somebody's baking next door. Now you move. Into a cool bowl, right away. Ten seconds more and it's burnt.
+* hide
+* prop none
+DESIRE (warm; look=cam): I'll tell you why I love that. You've got somebody at home who's been noisy for a week. Slamming cupboards. Sighing at the mail. And then one night they go quiet.
+DESIRE (plain; look=cam): A lot of people think, oh good, that's over. No, ma'am. That's when it's about to turn. You put your book down and you say, hey. Come here. What is it?
+DESIRE (dry; look=cam): You catch it right there, and it's the best thing in the kitchen. You miss it, and you're scrubbing a pan.
+DESIRE (warm; look=cam; act=kiss): Pour it over your waffles. Don't tell anyone how easy it was.

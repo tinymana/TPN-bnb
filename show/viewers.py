@@ -5,8 +5,8 @@ Four things can happen to a question:
   hold     something about it needs a person to look. Nothing held goes on air until the producer approves it
   care     it's about something serious. It's answered kindly, or left out
   help     somebody might be in danger. It never goes on air, and the dashboard asks a person to look at it now"""
-import calendar, collections, json, os, re, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request
-from . import script
+import calendar, collections, json, os, re, secrets, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request
+from . import script, settings
 COMMANDS, ALIAS, NAMES = {}, {}, "host"                  # program.py fills these in: command -> (kind of segment, topic)
 LEET = str.maketrans("013457@$!|", "oieastasil")
 # whole words, after accents and number-letters are undone. Plain swearing is bleeped out of the show the same way: it never gets on
@@ -68,7 +68,18 @@ def screen(text):
 
 
 class Room:
-    def __init__(s, mem, S): s.mem, s.S = mem, S
+    def __init__(s, mem, S): s.mem, s.S, s.out = mem, S, {}
+
+    def next(s):
+        """The question to answer now, if it's time for one. Website questions wait for her next show, and she takes one every now and then. The producer's own go straight in."""
+        now = time.time()
+        for r in s.mem.q("SELECT n FROM questions WHERE status IN ('writing','made')"):           # she went off the air before she got to it, so it goes back in line
+            if now - s.out.get(r["n"], 0) > 1200: s.mem.do("UPDATE questions SET status='ready' WHERE n=?", r["n"])
+        W = [r for r in s.waiting() if r["status"] == "ready"]; boss = next((r for r in W if r["source"] == "desk"), None); last = s.mem.q("SELECT MAX(done) AS t FROM questions WHERE status='aired' AND source!='desk'")[0]["t"] or 0
+        busy = s.mem.q("SELECT 1 FROM questions WHERE status IN ('writing','made') AND source!='desk'")
+        r = boss or (W[0] if W and not busy and now - last > s.S["question_every_minutes"] * 60 else None)
+        if r: s.out[r["n"]] = now
+        return r
 
     def waiting(s): return s.mem.q("SELECT * FROM questions WHERE status IN ('ready','care','writing','made') ORDER BY at")
 
@@ -76,7 +87,7 @@ class Room:
         """A message from outside. Returns (status, a plain reason)."""
         now = now or time.time(); p = parse(text, web=source != "chat" or boss)
         if not p: return "ignored", "not for this show"
-        if s.S["viewers"] == "off" and not boss: return "ignored", "viewer questions are off"
+        if not boss and (s.S["viewers"] == "off" or source == "chat" and not s.S["chat"]): return "ignored", "viewer questions are off"
         spread, topic = COMMANDS[p["ask"]]; t = p["text"]; sg = ""; words_ = True
         if len(re.sub(r"\W", "", t)) < 6: return "ignored", "too short"
         verdict, why = screen(t) if words_ else ("ready", "")
@@ -107,7 +118,7 @@ class Room:
 
     def tidy(s):
         """Questions nobody got to don't wait for ever, and what people typed isn't kept longer than the show needs it."""
-        now = time.time(); s.mem.do("UPDATE questions SET status='expired', done=? WHERE status IN ('ready','care') AND at<?", now, now - 3 * 3600); s.mem.do("UPDATE questions SET text='', who='' WHERE at<? AND status!='help'", now - 7 * 86400); s.mem.do("UPDATE questions SET text='', who='' WHERE at<?", now - 30 * 86400)
+        now = time.time(); s.mem.do("UPDATE questions SET status='expired', done=? WHERE status IN ('ready','care') AND at<(CASE source WHEN 'web' THEN ? ELSE ? END)", now, now - 7 * 86400, now - 3 * 3600); s.mem.do("UPDATE questions SET text='', name='', who='' WHERE at<? AND status!='help'", now - 7 * 86400); s.mem.do("UPDATE questions SET text='', who='' WHERE at<?", now - 30 * 86400)
 
 
 # ---------------------------------------------------------------- YouTube chat. The same free way Omar reads it, and the same key works for both
@@ -149,7 +160,7 @@ def listen(room, S, on_air, stop=None):
     chat = page = None; done = collections.deque(maxlen=800); stop = stop or threading.Event()
     while not stop.is_set():
         key = os.environ.get("YOUTUBE_KEY"); wait = 5
-        if not key or S["viewers"] == "off": CHAT["status"] = "off: add a YouTube key on the dashboard" if not key else "off in the settings"; chat = None
+        if not S["chat"] or not key or S["viewers"] == "off": CHAT["status"] = "off in the settings" if not S["chat"] or key else "off: add a YouTube key on the dashboard"; chat = None
         elif not on_air(): CHAT["status"] = "ready. The chat is read while this show is on"; chat = None
         else:
             try:
@@ -172,17 +183,27 @@ def listen(room, S, on_air, stop=None):
 
 
 WEB = {"status": "off"}
+def web_key():
+    """This PC's own password for the question box. It's made up here, once, and kept in .env. The box remembers the first one it meets."""
+    if not os.environ.get("SHOW_WEB_KEY"): settings.keep("SHOW_WEB_KEY", secrets.token_urlsafe(36))
+    return os.environ["SHOW_WEB_KEY"]
+
+
+def collect(room, S):
+    r = urllib.request.Request(S["web_questions"], json.dumps({"take": True}).encode(), {"content-type": "application/json", "user-agent": "tpn-studio", "x-show": script.WHO[0], "x-show-key": web_key()})
+    with urllib.request.urlopen(r, timeout=20) as f: L = json.load(f).get("questions", [])
+    for q in L[:40]: room.submit("web-" + str(q.get("who", "")), str(q.get("name", "")), str(q.get("text", "")), "web")
+
+
 def mailbox(room, S, on_air, stop=None):
-    """Questions from the website's box, when there is one."""
+    """Questions from the website's box. They're collected whether or not she's on, and wait here for her next show."""
     stop = stop or threading.Event()
     while not stop.is_set():
-        wait = 10
+        wait = 60 if on_air() else 300
         if not S["web_questions"] or S["viewers"] == "off": WEB["status"] = "off"; wait = 30
-        elif on_air():
-            try:
-                r = urllib.request.Request(S["web_questions"], json.dumps({"take": True}).encode(), {"content-type": "application/json", "x-show": script.WHO[0], "x-show-key": os.environ.get("SHOW_WEB_KEY", "")})
-                with urllib.request.urlopen(r, timeout=20) as f: L = json.load(f).get("questions", [])
-                for q in L[:20]: room.submit("web-" + str(q.get("who", "")), str(q.get("name", "")), str(q.get("text", "")), "web")
-                WEB["status"] = "listening"; wait = 15
-            except Exception as e: WEB["status"] = f"can't reach the website's question box ({type(e).__name__})"; wait = 90
+        elif S["demo"]: WEB["status"] = "not used in a demo"
+        else:
+            try: collect(room, S); WEB["status"] = "connected. Questions wait here for the next show"
+            except urllib.error.HTTPError as e: WEB["status"] = "the question box doesn't know this PC. Ask Claude to reset it" if e.code == 403 else f"the question box is having trouble ({e.code})"; wait = 900 if e.code == 403 else 120
+            except Exception as e: WEB["status"] = f"can't reach the website's question box ({type(e).__name__})"; wait = 120
         stop.wait(wait)

@@ -1,0 +1,17 @@
+kind: technique
+title: The first pancake's always wrong
+panel a = step | 1 | Flick of water | Heat the pan on medium for a few minutes. A drop of water should dance, then vanish. | 3 min | Medium
+panel b = step | 2 | Send in the scout | Butter lightly. Make one small pancake, two spoons of batter. | 2 min a side | Medium | Cooked through
+panel c = step | 3 | Read it, then fix it | Too dark: turn it down. Pale and flat: turn it up, or wait. Greasy: wipe the pan.
+DESIRE (dry; look=cam): The first pancake is always ugly. I've made about forty thousand pancakes, and I've never once met a pretty first one.
+* show a
+DESIRE (plain; look=card): It isn't you. It's the pan. The pan's not settled yet. So give it three minutes on medium, and flick a drop of water at it. If the water dances, you can start.
+* show b
+DESIRE (warm; look=card): And then you don't risk the good batter. You send in a scout. One little pancake, two spoons. Its whole job is to go in there and find out what's going on.
+* show c
+DESIRE (plain; look=card; act=count): Then you read it. Too dark, turn it down. Pale and flat, give it more time. Swimming in butter, wipe it out. Change one thing. Not everything. One.
+* hide
+DESIRE (laugh; look=cam): And that's dating! That's all that dinner was! That was a scout!
+DESIRE (warm; look=cam; act=gesture): You came home and cried because it went badly. Baby, you were still heating up. You found out you don't like a man who talks with his fork. That's information. Turn it down a little and pour another one.
+DESIRE (tender; look=cam): You don't throw out the bowl because of the first pancake. Look how much batter you've got left.
+DESIRE (dry; look=cam): And you eat the ugly one. Standing up. That's the cook's.

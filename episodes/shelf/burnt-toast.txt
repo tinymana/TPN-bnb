@@ -1,0 +1,16 @@
+kind: burnt
+title: Burnt toast
+panel s = card | Too dark? | A bit dark: Scrape it over the sink with a butter knife | Black one side: Slice it off, or make crumbs of the good half | Black all through: Let it go. It's forty cents | Next time: Turn it down, and stay in the room
+* sfx ding
+DESIRE (disbelief; look=away): Oh, what is that? Who's on fire?
+* beat 1
+DESIRE (warm; look=cam): That's toast. That was toast. Come here, let me see it.
+* show s
+DESIRE (plain; look=card): If it's only a little dark, you scrape it. Over the sink, with a butter knife. Not over the plate. You'd be amazed what comes off.
+DESIRE (plain; look=card): If one side's gone, you keep the side that's good. And if it's black the whole way through, sugar, that's forty cents. Let it go.
+* hide
+DESIRE (dry; look=cam): Now I've seen people eat that. I have. They'll sit there, crunching on charcoal, and say, no, no, it's fine, I like it like this.
+DESIRE (stern; look=cam; act=shake): Nobody likes it like that.
+DESIRE (warm; look=cam; act=gesture): I had a friend who was with a man for six years who forgot her birthday every year. And she'd say, oh, I don't care about birthdays. She'd cry in my car about not caring about birthdays.
+DESIRE (tender; look=cam): Some things you can scrape. Everybody's a little dark at the edges. But you're allowed to say, this is burnt, and I'd like another piece. You don't get a medal for swallowing it.
+DESIRE (warm; look=cam): There's a whole loaf right there. Turn it down a notch, and this time, stay in the room.

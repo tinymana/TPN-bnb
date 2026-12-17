@@ -1,7 +1,7 @@
 """Run with: npm test. Uses a stand-in for Claude, so it costs nothing and needs no connection."""
 import json, os, re, sys, tempfile, time, unittest
 os.environ.update(SHOW_SILENT="1", SHOW_HOME=tempfile.mkdtemp()); sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from show import engine as E, program as PR, script, writer
+from show import engine as E, program as PR, script, viewers, writer
 def claude(answers):
     L = list(answers); return lambda body: {"stop_reason": "end_turn", "usage": {"input_tokens": 1000, "output_tokens": 500}, "content": [{"type": "text", "text": json.dumps(L.pop(0))}]}
 say = lambda t, **k: {"who": "desire", "text": t, "mood": "warm", "look": "cam", "act": "", "do": "", "arg": ""} | k
@@ -39,9 +39,37 @@ class Show(unittest.TestCase):
         writer.SEND[0] = claude([NEW, {**FINE, "wont_work": True, "reason": "no liquid"}])
         with s.assertRaises(script.Bad): s.P.write("recipe", "corn fritters")
     def test_questions(s):
-        sub = lambda t, who: E.room.submit(who, "JaneDoe1987", t)[0]; s.assertEqual(sub("!ask he texted me after nine days, what do I do?", "a"), "ready"); s.assertEqual(sub("!ask my boyfriend hits me", "b"), "help"); s.assertEqual(sub("!ask I want to kill myself", "c"), "help"); s.assertEqual(sub("!ask my mom has cancer", "d"), "care"); s.assertEqual(sub("!ask I'm 14 and I like a boy", "e"), "hold"); s.assertEqual(sub("!ask fuck off", "f"), "rejected")
+        E.S["chat"] = True; s.addCleanup(E.S.__setitem__, "chat", False); sub = lambda t, who: E.room.submit(who, "JaneDoe1987", t)[0]; s.assertEqual(sub("!ask he texted me after nine days, what do I do?", "a"), "ready"); s.assertEqual(sub("!ask my boyfriend hits me", "b"), "help"); s.assertEqual(sub("!ask I want to kill myself", "c"), "help"); s.assertEqual(sub("!ask my mom has cancer", "d"), "care"); s.assertEqual(sub("!ask I'm 14 and I like a boy", "e"), "hold"); s.assertEqual(sub("!ask fuck off", "f"), "rejected")
         E.PULSE["at"] = time.time(); s.P.answer_plain(); r = [dict(x) for x in s.P.mem.q("SELECT * FROM questions WHERE who='a'")][0]; s.assertEqual(r["status"], "made", r["why"]); x = next(q["seg"] for q in E.QUEUE if q["seg"]["kind"] == "ask"); s.assertTrue(any(l.get("arg") == "phone" for l in x["lines"])); E.PULSE["at"] = 0
         for who in "bcdef": s.assertNotEqual([dict(x) for x in s.P.mem.q("SELECT * FROM questions WHERE who=?", who)][:1] and [dict(x) for x in s.P.mem.q("SELECT * FROM questions WHERE who=?", who)][0]["status"], "made")
+    def test_the_website_box_waits_for_her(s):
+        R = E.room; S = E.S; R.mem.do("DELETE FROM questions"); R.out.clear(); web = lambda t, who: R.submit("web-" + who, "Rosa", t, "web")[0]; S["chat"] = False
+        s.assertEqual(R.submit("x", "Al", "!ask should I text him?")[0], "ignored", "the chat is off"); s.assertEqual(web("He folds his pizza. Can I marry him?", "1"), "ready"); s.assertEqual(web("She never says good morning. What do I do?", "2"), "ready"); s.assertEqual(web("my husband hits me", "3"), "help")
+        R.mem.do("UPDATE questions SET at=at-?", 2 * 86400); R.tidy(); s.assertEqual(len(R.waiting()), 2, "they keep for days"); s.assertEqual([r["status"] for r in R.mem.q("SELECT status FROM questions WHERE status='help'")], ["help"])
+        E.QUEUE.clear(); E.PULSE["at"] = time.time(); s.P.answer_plain(); s.P.answer_plain(); Q = [q["seg"] for q in E.QUEUE if q["seg"]["kind"] == "ask"]; s.assertEqual(len(Q), 1, "one at a time"); s.assertIn("pizza", " ".join(l.get("text", "") for l in Q[0]["lines"]))
+        R.out.clear(); r = R.next(); s.assertIn("pizza", r["text"], "one she never got to goes back in line"); R.mem.do("UPDATE questions SET status='aired', done=? WHERE n=?", time.time(), r["n"]); s.assertIsNone(R.next(), "not two in a row")
+        R.mem.do("UPDATE questions SET done=done-? WHERE status='aired'", 26 * 60); s.assertIn("good morning", R.next()["text"]); R.mem.do("UPDATE questions SET at=at-?", 8 * 86400); R.tidy(); s.assertEqual(R.waiting(), []); s.assertFalse(R.mem.q("SELECT 1 FROM questions WHERE (text!='' OR name!='') AND status!='help'")); R.mem.do("DELETE FROM questions"); E.QUEUE.clear(); E.PULSE["at"] = 0
+    def test_collecting_from_the_box(s):
+        import http.server, threading; got = []
+        class H(http.server.BaseHTTPRequestHandler):
+            def do_POST(h): got.append((h.headers["x-show"], h.headers["x-show-key"], json.loads(h.rfile.read(int(h.headers["content-length"]))))); b = json.dumps({"questions": [{"who": "a1", "name": "Bo", "text": "He salts his cereal. Is that a sign?"}]}).encode(); h.send_response(200); h.send_header("content-length", str(len(b))); h.end_headers(); h.wfile.write(b)
+            def log_message(*a): pass
+        srv = http.server.HTTPServer(("127.0.0.1", 0), H); threading.Thread(target=srv.serve_forever, daemon=True).start(); was = E.S["web_questions"], viewers.settings.keep
+        try: viewers.settings.keep = lambda k, v: os.environ.__setitem__(k, v); os.environ.pop("SHOW_WEB_KEY", None); E.S["web_questions"] = f"http://127.0.0.1:{srv.server_port}/"; viewers.collect(E.room, E.S); viewers.collect(E.room, E.S)
+        finally: E.S["web_questions"], viewers.settings.keep = was; srv.shutdown(); os.environ.pop("SHOW_WEB_KEY", None)
+        s.assertEqual(got[0][0], "desire"); s.assertRegex(got[0][1], r"^[\w-]{40,100}$"); s.assertEqual(got[0][1], got[1][1]); s.assertEqual([r["text"] for r in E.room.waiting()], ["He salts his cereal. Is that a sign?"]); E.room.mem.do("DELETE FROM questions")
+    def test_nobody_is_sent_to_the_chat(s):
+        for d, _, F in os.walk(E.ROOT):
+            for f in F:
+                if f in ("lines.py", "index.html", "site.js") or "shelf" in d:
+                    with open(os.path.join(d, f), encoding="utf-8") as h: t = h.read()
+                    s.assertNotRegex(t, r"(?i)exclamation mark|!ask|live chat", f)
+    def test_mostly_cooking(s):
+        E.QUEUE.clear(); E.NOW.update(air=None); real = time.time; c = [real()]; time.time = lambda: c[0]; T = {}; air = ""
+        try:
+            while sum(T.values()) < 6 * 3600: E.PULSE["at"] = c[0]; q = E.after(air); E.give(q); d = E.length(q["seg"]); E.aired(q["air"]); air = q["air"]; k = q["seg"]["kind"]; T[k] = T.get(k, 0) + d; c[0] += d
+        finally: time.time = real; E.PULSE["at"] = 0; E.QUEUE.clear()
+        share = sum(v for k, v in T.items() if k in (*PR.COOK, "burnt", "technique", "pantry", "dish")) / sum(T.values()); print(f"\ncooking: {share:.0%}"); s.assertGreater(share, .62)
     def test_a_day_on_air(s):
         E.QUEUE.clear(); E.NOW.update(air=None); real = time.time; clock = [real()]; time.time = lambda: clock[0]; seen, total, air = [], 0., ""
         try:

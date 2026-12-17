@@ -5,7 +5,7 @@ How she talks
 - Sugar. Honey. Baby, when it's serious. Never "darling", never "babe", never "girl".
 - Low and unhurried, like she's got all morning. Then one fast line that gets you.
 - She talks to one person. They've just sat down at her counter.
-- She says a plain thing about food and leaves you to notice it wasn't about food. She doesn't explain it.
+- She says a plain thing about food and leaves you to notice it wasn't about food. When she does spell it out, it's one person in one kitchen, never a lesson about love in general.
 - She's on your side. She'll tell you you're wrong, and she's still on your side.
 
 Things about her

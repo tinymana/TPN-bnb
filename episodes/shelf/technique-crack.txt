@@ -1,0 +1,18 @@
+kind: technique
+title: Cracking an egg like you mean it
+panel a = step | 1 | Flat, not the edge | One firm tap on the flat counter. The edge of a bowl pushes shell inside.
+panel b = step | 2 | Thumbs in, open wide | Press your thumbs into the dent and pull the halves apart over a small cup.
+panel c = step | 3 | Shell in the egg? | Wet a finger, or scoop it out with a bigger piece of shell. Then wash your hands.
+DESIRE (warm; look=cam): There are two kinds of people who can't crack an egg. There's the one who hits it so hard it's on the wall. And there's the one who goes tap. Tap. Tap. Tap.
+* show a
+DESIRE (plain; look=card): One tap. On the counter, where it's flat. Not the edge of the bowl. The edge goes right through and takes the shell in with it. Flat, and firm, and once.
+* sfx egg
+* show b
+DESIRE (plain; look=card): Thumbs in the dent, and you open it up. Into a little cup first, so if it's a bad one, it hasn't ruined the other five.
+* show c
+DESIRE (dry; look=card): And if you get a bit of shell in there, don't chase it around with a spoon. Wet your finger. Or use a bigger piece of the shell, it cuts right in. Then you wash your hands.
+* hide
+DESIRE (laugh; look=cam): Now, the tappers. I know all about you. You're doing it at home too!
+DESIRE (warm; look=cam; act=gesture): You want him to ask you to move in. So you say, gee, my lease is up in March. Tap. You say, your place gets such nice light. Tap. You say, isn't it funny, paying two rents. Tap, tap, tap.
+DESIRE (dry; look=cam): And he's sitting there thinking, I hear something.
+DESIRE (tender; look=cam; act=lean): One time, honey. Flat and firm. I'd like us to live together. What do you think? It might be a good egg and it might not. But you'll know. And nobody'll be picking bits out of it for a year.

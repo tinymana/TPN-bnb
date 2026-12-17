@@ -1,0 +1,19 @@
+kind: technique
+title: Don't open the waffle iron
+panel a = step | 1 | Properly hot | Heat the iron all the way, then brush it with a little melted butter or oil. | 5 min
+panel b = step | 2 | Close it and walk away | Batter in the middle, not to the edges. Shut the lid. | 4 to 5 min
+panel c = step | 3 | Watch the steam | Lots of steam: not done. Almost none: lift the lid gently. If it pulls, close it again. | | | Steam nearly gone
+DESIRE (stern; look=cam; act=shake): Take your hand off that lid.
+* beat .9
+DESIRE (dry; look=cam): I could feel you doing it from here.
+* show a
+DESIRE (plain; look=card): Waffles. You get the iron hot, all the way hot, and a little butter on it. Don't put the batter in while it's still making up its mind.
+* show b
+DESIRE (warm; look=card): Batter goes in the middle. Not up to the edges, it'll find its own way there. You close the lid. And you walk away.
+* show c
+DESIRE (plain; look=card): You want to know if it's ready? Don't open it. Look at the steam. If there's steam pouring out of it, it's still working something out. When the steam's nearly stopped, you can lift the lid. And if it pulls, you put it back down and you say excuse me.
+* hide
+DESIRE (laugh; look=cam): You open it early, and what do you get? Two halves! Half on the top, half on the bottom, and you did that!
+DESIRE (warm; look=cam; act=gesture): So he's come home, and he's got steam coming out of him, and you say, what's wrong? Nothing. What's wrong? Nothing! What's wrong? That's you, lifting the lid.
+DESIRE (tender; look=cam): Say it once. I'm here when you want to talk. And then go and do something in the next room, where he can hear you humming. He'll let go when he's done. They nearly always do.
+DESIRE (dry; look=cam): Dennis has been steaming since two thousand and eleven. There's always one.

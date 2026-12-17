@@ -1,0 +1,14 @@
+kind: burnt
+title: Biscuits like hockey pucks
+panel s = card | Flat, hard biscuits | Why: The butter got warm, or the dough got worked too long | Save them: Split, butter and toast them, or cover them in gravy | Next time: Cold butter, cold milk, ten gentle folds at most | Cutting: Straight down. Don't twist
+* sfx splat
+DESIRE (disbelief; look=counter; act=taste): Well. You could prop a door with that.
+DESIRE (warm; look=cam): So your biscuits didn't rise. Come on. I'll tell you what you did, and I won't be mean about it.
+* show s
+DESIRE (plain; look=card): You kept touching them. That's it. Either your butter got warm, or you worked that dough and worked it, because it looked rough, and you wanted it smooth.
+DESIRE (plain; look=card): Cold butter. Ten folds, and stop. Cut straight down, and don't twist, because if you twist you seal up the sides and they can't climb.
+DESIRE (warm; look=card): And these ones aren't lost. Split them, butter them, toast them. Or bury them in gravy. I've been to some lovely funerals like that.
+* hide
+DESIRE (tender; look=cam; act=lean): It's meant to look rough. That's what I want you to hear. The shaggy ones rise.
+DESIRE (dry; look=cam): You've been working on him for two years, haven't you? You did his shirts. You did his hair. You got him saying supper and not chow. You've got him so smooth, and you can't work out why he just lies there.
+DESIRE (warm; look=cam; act=gesture): Leave a person a few lumps, sugar. You fell for the shaggy one. You put him somewhere warm, and you get your hands off, and you watch how high he goes.

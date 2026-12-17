@@ -13,11 +13,13 @@ DEFAULT = {
     "captions": False,
     "speed": 1.0,                   # how fast the host talks, 0.85 to 1.15
     "mode": "auto",                 # auto: the channel runs itself. emergency: only the scripts in this folder
-    "viewers": "auto",              # questions from chat. auto: clean ones air. approve: you approve each one. off
+    "viewers": "auto",              # questions from outside. auto: clean ones air. approve: you approve each one. off: none at all
+    "chat": False,                  # True also takes !ask questions from the YouTube chat
+    "question_every_minutes": 25,   # the least time between two viewers' questions. They wait their turn, for up to a week
     "cooldown_minutes": 20,
     "queue_limit": 40,
     "chat_channel": "https://www.youtube.com/@watchtpn",
-    "web_questions": "",            # the website's question box, when it's connected
+    "web_questions": "https://mpdesdsdzgtofslbrdgy.supabase.co/functions/v1/tpn-ask",   # the website's question box
     "demo": False,
 }
 

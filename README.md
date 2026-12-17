@@ -33,9 +33,10 @@ Make a file called `episodes/mine/recipes.txt` and write it the way `show/data/r
 ## What she's got
 
 - 33 original recipes, written in cups and grams, with allergens
-- 16 letters, 5 rounds of Red Flag, Green Flag, and 22 more talks, rescues, lessons and stories about her four husbands
+- 18 cooking lessons and breakfast rescues, where the advice comes out of the pan
+- 16 letters, 5 rounds of Red Flag, Green Flag, and more talks and stories about her four husbands
 - That's about 80 minutes with nothing repeated. New episodes are written in the Claude app and arrive with updates. The Claude key is only for answering viewers, with Haiku, for at most 25 cents a day
-- Viewers ask her things with `!ask` in the YouTube chat
+- People can leave her a relationship question on the website. It waits for her next show, for up to a week, and she takes one every now and then (`question_every_minutes` in `settings.json`). She doesn't read the YouTube chat, unless you set `chat` to `true`
 
 ## The rules it never breaks
 
@@ -52,6 +53,7 @@ Make a file called `episodes/mine/recipes.txt` and write it the way `show/data/r
 | `episodes/shelf/` | her letters, talks and lessons as plain text. Put your own in `episodes/mine/` |
 | `studio/` | the picture: Lady Desire, her kitchen and the cards |
 | `index.html`, `site/` | the website |
+| `web/` | the website's question box: two small tables and one function on Supabase |
 | `tools/` | turns the Blender files and sounds into what the page uses |
 
 `START_DEMO.bat` on Windows or `./start_demo.sh` runs the whole channel with captions and no voices.

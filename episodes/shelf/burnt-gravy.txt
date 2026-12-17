@@ -1,0 +1,16 @@
+kind: burnt
+title: Lumps in the gravy
+panel s = card | Lumpy gravy | Right now: Take it off the heat and whisk like you mean it | Still lumpy: Pour it through a sieve. Press with a spoon | Too thick after: Splash of warm milk | Next time: Cook fat and flour 2 minutes first, then add milk a little at a time
+DESIRE (plain; look=cam; act=whisk): Biscuits are in. Sausage is done, it's at a hundred and sixty. And the gravy's got lumps.
+* beat .8
+DESIRE (warm; look=cam): Don't you cry in it. It's salty enough. Lumps are the easiest thing in the world.
+* show s
+* sfx whisk
+DESIRE (plain; look=card): You take it off the heat, and you whisk it. Hard. Half of them give up right there. The other half, you get your sieve, and you pour the whole thing through, and you push it with a spoon. Nobody will ever know.
+DESIRE (plain; look=card): If it's gone thick on you, a splash of warm milk. There. That's gravy.
+* hide
+DESIRE (dry; look=cam): You know where a lump comes from? It's dry flour that got wet too fast on the outside. So the outside sealed up, and the middle stayed dry. It's sitting there in all that milk, and it's dry inside.
+* beat 1
+DESIRE (tender; look=cam; act=pearls): I've known some people like that. Gerald was like that. All that love going by, and none of it getting in.
+DESIRE (plain; look=cam; act=gesture): And you can't fix that by pouring more on. I tried. You go a little at a time, and you keep it warm, and you keep stirring. Not, why don't you ever talk to me? You say, tell me one thing about your day. One. That's a splash. And tomorrow, another splash.
+DESIRE (warm; look=cam; act=nod): And some lumps stay in. It's still gravy, honey. You can still put it on a biscuit.

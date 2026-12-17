@@ -173,7 +173,7 @@ def writing_loop():
             on = S["writer"] != "off" and writer.have_key() and DESK["writing"]; writer.STATE.update(on=on, doing="")
             if not on:
                 P.answer_plain(); continue
-            q = next((r for r in room.waiting() if r["status"] == "ready"), None) if on_air() else None; req = mem.q("SELECT * FROM requests WHERE status='waiting' ORDER BY at LIMIT 1")
+            q = room.next() if on_air() else None; req = mem.q("SELECT * FROM requests WHERE status='waiting' ORDER BY at LIMIT 1")
             if q:
                 mem.do("UPDATE questions SET status='writing' WHERE n=?", q["n"]); seg = attempt(lambda: P.answer(dict(q)), "an answer")
                 if seg: seg["question"] = q["n"]; mem.do("UPDATE questions SET status='made' WHERE n=?", q["n"]); insert(seg)

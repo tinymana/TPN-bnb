@@ -1,0 +1,14 @@
+kind: morning
+title: What you make when they stay
+panel c = card | Breakfast for the morning after a good night | Coffee: Already on. Don't ask, pour | Eggs: However they like them. Ask once | Toast: Too much of it. It gives your hands something to do | Say: I'm glad you're here
+DESIRE (whisper; look=cam; act=lean): Is there somebody still asleep in there?
+* beat 1.1
+DESIRE (warm; look=cam; act=hair): Well. Good morning to you.
+DESIRE (plain; look=cam): Now, you don't panic, and you don't do a seven-course brunch. I've seen people get out a melon baller. Nobody wants to wake up next to a hotel.
+* show c
+DESIRE (plain; look=card): You put the coffee on. You want the smell to do the talking. Then you ask, how do you like your eggs? Once. And then you make them like that, even if they say well done.
+DESIRE (warm; look=card): And you make too much toast. It isn't for eating. It's for when neither one of you knows what to say, and you can both butter something.
+* hide
+DESIRE (dry; look=cam): You'll learn a lot at that table. Do they get up and rinse the plate? Do they ask what you take in your coffee? Ray never asked. Three years. I take it black, Ray.
+DESIRE (tender; look=cam): And somewhere around the second cup, you say it. I'm glad you're here. That's all. You don't ask, what are we? Nobody's anything before eleven.
+DESIRE (warm; look=cam; act=kiss): If they're still there at lunch, you can ask over the soup.

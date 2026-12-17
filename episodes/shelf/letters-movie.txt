@@ -8,4 +8,5 @@ DESIRE (laugh; look=cam): Since October! There are people who've had a baby sinc
 DESIRE (warm; look=cam): He isn't asking about the movie. He can see the movie. He's sitting in the dark next to somebody he likes, and he can't leave it alone. He wants to be in it with you.
 DESIRE (dry; look=cam): It's still annoying. I'd have put a cushion over his face.
 DESIRE (plain; look=cam; act=count): So. You have talking movies, and you have quiet movies. Talking movies, anything goes, throw popcorn. Quiet movies, he gets three questions, and he's got to spend them wisely. Write it on the fridge.
+DESIRE (warm; look=cam): And make popcorn. The real kind, in a pot, with a lid, and you shake it. It's very hard to ask who's that with your mouth full.
 DESIRE (warm; look=cam; act=nod): Watch what he does with his three. You'll learn a lot about a person, when they've only got three questions.

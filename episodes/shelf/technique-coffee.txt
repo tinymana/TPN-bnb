@@ -1,0 +1,18 @@
+kind: technique
+title: A decent pot of coffee
+panel a = step | 1 | Enough coffee | 2 level tablespoons of ground coffee for every 6 oz (180 ml) of water.
+panel b = step | 2 | Not quite boiling | Boil the kettle, then let it sit. Very hot, not raging. | 30 sec
+panel c = step | 3 | Wet it, then wait | Pour just enough to wet the grounds. Wait. Then pour the rest slowly. | 30 sec, then 3 min
+DESIRE (dry; look=cam): Somebody in your house is making bad coffee, and everybody's too polite to say so. I'm going to say so.
+* show a
+DESIRE (plain; look=card): It's weak, because they're being careful. Two level tablespoons for every six ounces of water. That's a proper cup. If you hold back on the coffee, all you've made is brown water that's sorry.
+* show b
+* sfx pour
+DESIRE (warm; look=card): Then the kettle. You boil it, and you give it half a minute to calm down. You don't pour when it's raging. You'll scorch it, and it'll be bitter, and you'll blame the coffee.
+* show c
+DESIRE (plain; look=card): And here's the part people skip. You pour a little bit first. Just enough to get it wet. And you wait. It puffs up. It's breathing. And then you pour the rest, nice and slow.
+* hide
+DESIRE (tender; look=cam): That's how you bring something up with somebody, by the way. Same three steps.
+DESIRE (plain; look=cam; act=count): You say enough, so they know what it's about. You don't say it boiling. And you say a little bit first, and you let it breathe. I want to talk about your mother. Sip. Let it puff up. And then you pour.
+DESIRE (laugh; look=cam): People walk in and throw the whole kettle! And they wonder why it's bitter!
+DESIRE (warm; look=cam; act=nod): Make a good pot. Take them a cup. Half of what you were going to fight about goes away with the first swallow.
