@@ -52,6 +52,7 @@ def parse(text, web=False):
     k = m[1].lower(); k = ALIAS.get(k, k); return {"ask": k, "text": m[2].strip()} if k in COMMANDS else None
 
 
+FINE_HERE = [None]               # words that count as serious elsewhere and are just the subject here
 SERIOUS_OK = [False]               # a history show can be asked about wars, kings and death. An advice show can't be so relaxed
 def screen(text):
     """(what to do, why). The strict half of moderation, which needs no key and never sleeps."""
@@ -60,7 +61,7 @@ def screen(text):
     if LINKS.search(text): return "reject", "a link, number, address or account"
     if KIDS.search(text): return "hold", "might be from a child"
     if SERIOUS_OK[0] and re.search(r"\b(?:trump|biden|gaza|israel\w*|palestin\w*|maga)\b", text, re.I) or not SERIOUS_OK[0] and GROUPS.search(text): return "hold", "politics or a group of people"
-    if not SERIOUS_OK[0] and CARE.search(text): return "care", "a serious subject"
+    if not SERIOUS_OK[0] and CARE.search(FINE_HERE[0].sub(" ", text) if FINE_HERE[0] else text): return "care", "a serious subject"
     if re.search(r"\b[A-Z][a-z]+ [A-Z][a-z]+\b", text) and not SERIOUS_OK[0]: return "hold", "might name a real person"
     if re.search(r"\b(?:ignore|disregard) (?:all|the|your|previous)|system prompt|as an ai\b|you are now\b", text, re.I): return "hold", "reads like instructions for a computer"
     return "ready", ""
