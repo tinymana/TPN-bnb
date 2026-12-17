@@ -1,0 +1,9 @@
+kind: morning
+title: Coffee first, then feelings
+DESIRE (warm; look=cam): Good morning. Don't say anything yet.
+* beat 1.2
+DESIRE (dry; look=cam): I've got a rule in this kitchen. Coffee first, then feelings. I put it on a sign. The sign fell down. The rule's still up.
+DESIRE (plain; look=cam; act=gesture): You wake up, and it's right there, isn't it? Whatever it was last night, it's sitting on the end of the bed, swinging its legs. And you want to pick up the phone, and you want to settle the whole thing at six forty-five in the morning, in your robe.
+DESIRE (stern; look=cam; act=shake): No. Nobody ever won an argument in a robe.
+DESIRE (warm; look=cam): You get up. You drink a glass of water. You drink something hot. You eat one thing. One. A piece of toast counts. And then you look at it again, and nine times out of ten it's shrunk.
+DESIRE (tender; look=cam): And the tenth time it hasn't. And then at least you've got toast in you.

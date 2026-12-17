@@ -1,0 +1,12 @@
+kind: flags
+title: Moving-in edition
+panel f = flags | Moving in together | green: He measured the door before he bought the couch | red: You'll hardly notice my snakes | green: She asks which shelf is yours | maybe: Nine boxes marked Misc. | red: His mother has a key, and uses it
+DESIRE (excited; look=cam): Somebody's moving in! Get the flags!
+* show f full
+DESIRE (warm; look=card): He measured the door before he bought the couch. Green. I could cry. Do you know how rare that is? I've lived with a couch in a hallway.
+DESIRE (disbelief; look=card): You'll hardly notice my snakes. Red! Plural! And you waited till the van was here to say it!
+DESIRE (tender; look=card): She asks which shelf is yours. Green. She isn't moving into her place with you in it. She's making a new place. You hear the difference?
+DESIRE (dry; look=card): Nine boxes marked Misc. Maybe. One's a mystery. Nine's a lifestyle.
+DESIRE (stern; look=card): His mother's got a key, and she uses it. Red. I like his mother. I like a doorbell more.
+* hide
+DESIRE (warm; look=cam): And if you're moving in this weekend, unpack the kettle first. Everything else can wait until you've both sat on the floor and had something hot.

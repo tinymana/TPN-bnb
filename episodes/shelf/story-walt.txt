@@ -1,0 +1,10 @@
+kind: story
+title: Husband number three: Walt
+DESIRE (tender; look=cam): Number three was Walt. I don't tell jokes about Walt.
+* beat .9
+DESIRE (warm; look=cam): Well. One joke. He put ketchup on everything. On my good eggs. He'd look me in the eye, and he'd shake that bottle.
+DESIRE (tender; look=cam): Walt fixed elevators. He'd come home with grease on his hands, and he'd wash them for five whole minutes before he'd touch me. Five minutes. I used to stand there and watch him wash. That was the most romantic thing I ever saw, and it was a man and a bar of soap.
+DESIRE (tender; look=cam): We had eleven years. I'm not going to tell you how it ended, because you can guess, and because that's not the part I want you to have.
+* beat .8
+DESIRE (warm; look=cam; act=pearls): The part I want you to have is the hands. Somebody who's careful before they touch you. You find that, you don't let anybody talk you out of it because he's not exciting.
+DESIRE (tender; look=cam): I still keep a bottle of ketchup. I don't even like it. It just lives there.

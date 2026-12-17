@@ -1,0 +1,9 @@
+kind: morning
+title: Asking for help is a recipe too
+DESIRE (tender; look=cam; act=lean): Is there somebody you ought to have called by now?
+* beat 1
+DESIRE (plain; look=cam): I know. You don't want to bother them. You say it'll pass. You say, they've got their own troubles. I said it for the whole of one winter, and I had a sister four streets away.
+DESIRE (warm; look=cam; act=gesture): So let me turn it around. Say it was her. Say she was sitting there in the dark, not calling you, so she wouldn't bother you. How would you feel? You'd be furious. You'd have your coat on.
+DESIRE (warm; look=cam): It isn't a burden, when somebody you love lets you carry the groceries. It's the best thing that happens all day.
+DESIRE (plain; look=cam; act=count): So here's how you do it. You say, I'm having a hard time, and I don't need you to fix it. Can you come and sit? That's the whole recipe. Three ingredients.
+DESIRE (tender; look=cam): And then you let them in, with the place like it is. Don't you tidy up.

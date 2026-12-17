@@ -1,0 +1,12 @@
+kind: letters
+title: His mother salts my food
+panel l = letter | My mother-in-law comes every Sunday. She salts everything I make before she tastes it. Every time. She looks right at me. | Seasoned in Savannah | A letter written for the show
+DESIRE (excited; look=cam): Ooh. Ooh, I like this one.
+* show l
+DESIRE (plain; look=card): My mother-in-law comes every Sunday. She salts everything I make before she tastes it. Every time. She looks right at me. Signed, Seasoned in Savannah.
+* hide
+DESIRE (dry; look=cam): She looks right at you. I respect the commitment.
+DESIRE (warm; look=cam; act=lean): Now, you've got two roads here. The low road is, you put sugar in the salt shaker. I'm not telling you to do that. I'm telling you it was the best Sunday of nineteen eighty-eight.
+DESIRE (plain; look=cam): The high road is, you ask her to teach you something. Go on. Call her up and say, how do you make that thing he talks about? And she'll come in your kitchen, and she'll roll up her sleeves, and for once she won't be a guest.
+DESIRE (tender; look=cam): That woman's been the one who feeds people her whole life. Now she comes over and sits down and gets handed a plate. She doesn't know who she is with a plate in her hand. So she picks up the salt.
+DESIRE (warm; look=cam; act=nod): Give her a spoon. Most people who criticize the cooking just miss the kitchen.

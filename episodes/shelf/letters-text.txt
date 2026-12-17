@@ -1,0 +1,14 @@
+kind: letters
+title: Should I text him?
+panel l = letter | It has been nine days. I have typed the message forty times. It just says hey. Should I send it? | Thumbs in Tucson | A letter written for the show
+DESIRE (tender; look=cam): Oh, this one's short. The short ones are always the worst.
+* show l
+DESIRE (plain; look=card): It has been nine days. I have typed the message forty times. It just says hey. Should I send it? Thumbs, in Tucson.
+* hide
+* beat .8
+DESIRE (stern; look=cam; act=shake): No.
+DESIRE (warm; look=cam): Put it down, baby. Put the phone in the bread box. I'm not joking, that's what a bread box is for now.
+DESIRE (plain; look=cam; act=gesture): Let me ask you this. Say he writes back. Say he says hey. Then what? You're holding two heys and you've still got the same empty feeling, only now it vibrates.
+DESIRE (tender; look=cam): You don't miss the conversation. You miss having somebody to tell things to. So tell somebody. Call your sister. Call that friend who's been waiting nine days for you to come up for air.
+DESIRE (dry; look=cam): And if you've got to write to him, write it all. Every word. On paper. Then make pancakes on top of it.
+DESIRE (warm; look=cam; act=kiss): Nine days is a lot of days. Don't you throw those away on three letters.

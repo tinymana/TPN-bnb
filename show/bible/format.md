@@ -1,0 +1,7 @@
+HOW TO FILL IN THE SCRIPT
+- lines, in order. who desire is speech: one to four short sentences a line. mood is how it's said. look is where she looks: cam (the viewer), card (the recipe card or letter), bowl, stove, ceiling. act is optional business: whisk, crack, pour, sprinkle, flip, taste, kiss (blows one), hair (pats it), pearls, fan, pray, lean, gesture, shrug, shake, nod, count, chop, wave, glance, sigh, laugh.
+- who do is a cue between lines, with empty text. do show, arg the name of a card: i is the ingredients, s0, s1, s2 and so on are the steps in order, l is the letter, f is the flags (use "f full"). do hide takes it down. do beat, arg 0.6 to 2.2, is a silence. do sfx, arg sizzle, sear, egg, whisk, pour, ring, pickup, hangup, splat, flip, ding, kiss or wah. do prop, arg pan, spatula, phone or mishap (the pancake on her head) puts it there, arg none takes it away.
+- A recipe: fill in ingredients, serves and steps. Show i, then every step in order, and talk through each one while it's up. Step text is what somebody reads from across the kitchen, so keep it under 170 characters. time, heat and until can be empty.
+- A letter: fill in letter. Show l before she reads it, and have her read it out exactly as it's written, then "Signed," and the name.
+- Flags: fill in flags, show "f full", and give each one its verdict in the same order.
+- Leave anything you don't use empty. remember is one plain sentence about her life that the show should keep, or empty. gags: the running jokes you used.

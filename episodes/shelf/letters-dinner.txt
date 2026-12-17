@@ -1,0 +1,12 @@
+kind: letters
+title: What do you want for dinner
+panel l = letter | Every night I ask what she wants for dinner. She says she doesn't care. I suggest something. She says not that. This has been going on for six years. I am losing weight. | Hungry in Hoboken | A letter written for the show
+DESIRE (dry; look=cam): I know what this one is. I knew from the stamp.
+* show l
+DESIRE (plain; look=card): Every night I ask what she wants for dinner. She says she doesn't care. I suggest something. She says, not that. This has been going on for six years. I am losing weight. Signed, Hungry, in Hoboken.
+* hide
+* beat .9
+DESIRE (warm; look=cam): Baby, at six o'clock in the evening, nobody knows what they want. She's been deciding things since she opened her eyes. You're asking her to write a novel.
+DESIRE (plain; look=cam; act=gesture): You don't ask her what she wants. You say, it's tacos or it's eggs. Two things. That's all. Anybody can do two things. If she says neither, then she's cooking, and that's the law.
+DESIRE (excited; look=cam): Or you do what I do. Same thing, same night, every week! Monday's eggs! Tuesday's soup! People think that's dull! It isn't dull, it's the freest I've ever been!
+DESIRE (tender; look=cam): Six years you've asked that woman what she wants, every single night. You know that's love, don't you? It's badly organized. But that's what it is.

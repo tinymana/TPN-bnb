@@ -1,0 +1,11 @@
+kind: letters
+title: We both want the window side
+panel l = letter | We moved in together last week. We both sleep on the window side. Neither of us will say it out loud. We have been going to bed earlier and earlier. Last night it was ten past seven. | Wide Awake in Wilmington | A letter written for the show
+* show l
+DESIRE (plain; look=card): We moved in together last week. We both sleep on the window side. Neither of us will say it out loud. We have been going to bed earlier and earlier. Last night it was ten past seven. Signed, Wide Awake, in Wilmington.
+* hide
+* beat 1.2
+DESIRE (laugh; look=cam): Ten past seven! The sun was up!
+DESIRE (warm; look=cam): Oh, I love you two. You're racing each other to bed, and not for the reason anybody'd hope.
+DESIRE (plain; look=cam): This is it. This is the whole thing about living with somebody, right here. It isn't the big stuff. The big stuff, you talk about. It's the window. It's the thermostat. It's whose mug.
+DESIRE (tender; look=cam; act=lean): So you go home and you say it. I want the window. And they'll say, so do I. And you'll both laugh, because you've been so polite you were nearly having dinner at four. And then you flip a coin. Or you turn the bed around, honey. Put the window at the feet.

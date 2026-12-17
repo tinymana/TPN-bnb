@@ -1,0 +1,11 @@
+kind: burnt
+title: Burnt rice
+panel s = step | ! | You burned the rice | Take it off the heat. Don't stir. Lift the top into a clean pot. Lay a slice of bread on it, lid on, 5 minutes. | 5 minutes | Off
+* sfx sizzle
+DESIRE (disbelief; look=cam): Do you smell that? That's rice. That's rice at the bottom of somebody's pot, right now.
+DESIRE (stern; look=cam; act=chop): Don't stir it! You stir it, you've told everybody. Whatever's burned is at the bottom. Leave it at the bottom.
+* show s
+DESIRE (plain; look=card): Take it off the heat. Lift the good rice off the top, gently, into a clean pot. Lay a slice of bread on it, put the lid on, and give it five minutes. The bread soaks up some of the smell.
+* hide
+DESIRE (dry; look=cam): It won't save all of it. It'll save most of it. Fill the burned pot with hot water and walk away. You can't scrub it angry. It only comes off when it's good and ready.
+DESIRE (tender; look=cam; act=lean): Same goes for a bad day, sugar. The worst of it's only at the bottom. Don't you stir it all the way through the rest.

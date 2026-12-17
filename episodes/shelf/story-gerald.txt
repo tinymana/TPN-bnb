@@ -1,0 +1,10 @@
+kind: story
+title: Husband number one: Gerald
+DESIRE (tender; look=cam; act=pearls): People ask me, how many times have you been married? And I say, how many chairs have you got?
+DESIRE (warm; look=cam): Four husbands. I'll tell you about the first. His name was Gerald, and Gerald alphabetized the spices.
+* beat .8
+DESIRE (dry; look=cam): I know. I should have seen it. I thought it was charming. I thought, here's a man who cares where the cumin is.
+DESIRE (plain; look=cam; act=gesture): First it was the spices. Then it was the towels. Then one morning I came down, and there was a label on the drawer, and the label said, forks. And sugar, I looked at that drawer, and I thought, I know that they're forks.
+DESIRE (tender; look=cam): He wasn't a bad man, Gerald. He just thought if everything had a place, then nothing could go missing. And I went missing. I was standing right there in the kitchen, and I'd gone missing.
+DESIRE (warm; look=cam; act=nod): So here's what Gerald taught me. You can be very well organized, and very lonely. I don't label things now. Last week I put cinnamon on a pork chop. It was the best thing I made all month.
+DESIRE (dry; look=cam): He's remarried. She's a librarian. I sent a card. I put it in the wrong envelope on purpose.

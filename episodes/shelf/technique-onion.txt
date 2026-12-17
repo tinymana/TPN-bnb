@@ -1,0 +1,11 @@
+kind: technique
+title: Chopping an onion without a scene
+panel c = card | The onion | Keep the root on: It holds everything together | Half, then flat side down: So it can't roll | Sharp knife: A dull one crushes, and crushing makes you cry | Cold onion: Ten minutes in the fridge helps | Knuckles out, fingertips in: You need those
+DESIRE (dry; look=cam; act=fan): If anybody asks, I was chopping an onion. That's been true about half the time.
+* show c
+DESIRE (plain; look=card): Leave the root on. The hairy end. It holds the whole thing together while everybody else is being taken apart. Every family's got one.
+DESIRE (plain; look=card): Cut it in half, straight down, and lay it on the flat side, so it can't roll away from you. Now it's got nowhere to go.
+DESIRE (stern; look=card): And a sharp knife. A dull knife is the dangerous one. You push harder, it slips. And it crushes the onion, and that's what gets in your eyes.
+DESIRE (plain; look=card): Put it in the fridge for ten minutes first, that helps. And tuck your fingertips in. I like all ten of yours.
+* hide
+DESIRE (tender; look=cam): And if you cry anyway, go on and cry. You were holding something sharp, and you were making dinner for somebody. That's a perfectly good time.

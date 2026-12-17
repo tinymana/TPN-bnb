@@ -1,0 +1,13 @@
+kind: letters
+title: He wants to be friends
+panel l = letter | We broke up in March. He wants to be friends. He calls every night to tell me about his day. I'm not over him. He has started seeing someone. | Stirred, Not Fine | A letter written for the show
+DESIRE (warm; look=cam): Get your coffee for this one.
+* show l
+DESIRE (plain; look=card): We broke up in March. He wants to be friends. He calls every night to tell me about his day. I'm not over him. He has started seeing someone. Signed, Stirred, Not Fine.
+* hide
+DESIRE (tender; look=cam): Oh, honey.
+DESIRE (plain; look=cam; act=count): Let me count up what he's got. He's got a new girl. And he's got you, every night, for free, doing the listening. He broke up with you and he kept the best part.
+DESIRE (stern; look=cam): That's not a friend. That's a subscription.
+DESIRE (warm; look=cam; act=gesture): You can be friends with an ex. I'm friends with two of mine. One does my taxes. But you can't be friends while it still hurts to hear the key in the door. You've got to let it go cold first. All the way cold.
+DESIRE (plain; look=cam): So you tell him, kindly. I can't do the calls anymore. I'll reach out when I'm ready. And then you don't explain it. You've got nothing to explain.
+DESIRE (tender; look=cam; act=pearls): The first evening's going to be very quiet. Cook something that takes an hour. And then it'll be the second evening.

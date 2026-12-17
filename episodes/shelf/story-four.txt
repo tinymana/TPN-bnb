@@ -1,0 +1,9 @@
+kind: story
+title: Husband number four, pending
+DESIRE (warm; look=cam; act=hair): And then there's number four. We're still married. Technically.
+DESIRE (dry; look=cam): His name's Dennis, and Dennis went to a conference. In two thousand and eleven.
+* beat 1.4
+DESIRE (plain; look=cam): He calls. He's fine. He's in Arizona. He says the dry heat's good for him, and I say, well, the quiet's good for me. I believe that's what they call an arrangement.
+DESIRE (warm; look=cam; act=gesture): People want it to be sad. It isn't sad. I get the whole bed, I've got the good pan, and on my birthday there's a box of oranges on the step.
+DESIRE (tender; look=cam): Not everything that isn't a fairy tale is a tragedy. There's a whole lot of room in between, and most of us live there, and it's got a nice kitchen.
+DESIRE (dry; look=cam): I do wish he'd sign the thing, though.

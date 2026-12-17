@@ -1,0 +1,10 @@
+kind: letters
+title: She is always late
+panel l = letter | My girlfriend is late for everything. I tell her seven so she'll come at half past. She has worked it out. Now she comes at eight. | Waiting in Wichita | A letter written for the show
+* show l
+DESIRE (plain; look=card): My girlfriend is late for everything. I tell her seven, so she'll come at half past. She has worked it out. Now she comes at eight. Signed, Waiting, in Wichita.
+* hide
+DESIRE (dry; look=cam): So it's an arms race.
+DESIRE (plain; look=cam): You lied to her about the time, and she caught you, and now neither one of you believes a clock. Sugar, you two are the only people I know who've got trust issues with a number.
+DESIRE (warm; look=cam; act=gesture): Here's what you do. You tell her the real time. Once. And when it gets to the real time, you go. You don't sulk, and you don't call from the car. You go in, you sit down, you order the bread.
+DESIRE (tender; look=cam): You aren't punishing her. You're having a nice evening, and it starts at seven. And she can walk in on you having a nice time, and I'll bet you she doesn't like missing the bread.

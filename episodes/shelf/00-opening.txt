@@ -1,0 +1,5 @@
+kind: opening
+title: Breakfast and Breakups
+DESIRE (grand; look=cam): Serve it hot!
+DESIRE (excited; look=cam): Let it go!
+DESIRE (grand; look=cam): Breakfast and Breakups!

@@ -1,0 +1,11 @@
+kind: letters
+title: He talks through movies
+panel l = letter | He asks me who that is. He asks me why they did that. I'm watching it for the first time too. We have been watching the same film since October. | Paused in Portland | A letter written for the show
+* show l
+DESIRE (plain; look=card): He asks me who that is. He asks me why they did that. I'm watching it for the first time too. We have been watching the same film since October. Signed, Paused, in Portland.
+* hide
+DESIRE (laugh; look=cam): Since October! There are people who've had a baby since October!
+DESIRE (warm; look=cam): He isn't asking about the movie. He can see the movie. He's sitting in the dark next to somebody he likes, and he can't leave it alone. He wants to be in it with you.
+DESIRE (dry; look=cam): It's still annoying. I'd have put a cushion over his face.
+DESIRE (plain; look=cam; act=count): So. You have talking movies, and you have quiet movies. Talking movies, anything goes, throw popcorn. Quiet movies, he gets three questions, and he's got to spend them wisely. Write it on the fridge.
+DESIRE (warm; look=cam; act=nod): Watch what he does with his three. You'll learn a lot about a person, when they've only got three questions.

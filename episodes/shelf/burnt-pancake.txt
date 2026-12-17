@@ -1,0 +1,18 @@
+kind: burnt
+title: When it lands on your head
+DESIRE (dry; look=ceiling): So you went for the big flip.
+* prop pan
+DESIRE (excited; look=cam): You saw it on television! You thought, I can do that! It's all in the wrist!
+* sfx flip
+* beat .9
+* prop none
+* prop mishap
+* sfx splat
+* beat 2
+DESIRE (dry; look=cam): It's all in the wrist.
+* beat 1
+DESIRE (dry; look=cam): I've been cooking for a long time. I want you to know that. I want you to look at me, and I want you to know that this can happen to anybody, at any time, on television.
+DESIRE (warm; look=cam): And look. I'm still here. Nobody's arrested me. It's warm, if you want to know. It's actually quite nice.
+* prop none
+DESIRE (plain; look=cam): The trick is, you don't throw it. You slide it to the far lip of the pan, and you nudge. It only has to turn over. It doesn't have to see the ceiling.
+DESIRE (warm; look=cam; act=kiss): And if you drop one, you drop one. You've got a whole bowl of batter there. That's what the bowl's for.

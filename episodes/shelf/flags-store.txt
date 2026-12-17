@@ -1,0 +1,12 @@
+kind: flags
+title: Grocery store edition
+panel f = flags | At the grocery store | green: They put the cart back | red: They eat the grapes before they pay | green: They know what you're allergic to | maybe: They have a system | red: They leave the ice cream in the cereal aisle
+DESIRE (plain; look=cam; act=lean): You can date a person for six months, and you won't know them like you'll know them after one trip to the store. Flags.
+* show f full
+DESIRE (warm; look=card): They put the cart back. Green. Nobody makes you. Nobody's looking. That's character, rolling along on one bad wheel.
+DESIRE (dry; look=card): They eat the grapes before they've paid. Red. It's by weight! They're stealing, and it's the saddest crime there is!
+DESIRE (tender; look=card): They pick up the box, and they turn it over, and they check it for the thing you're allergic to. And you never asked. Green. Oh, that's a big green.
+DESIRE (dry; look=card): They've got a system. Maybe. If it's a list, marry them. If it's a laminated map, you meet me outside.
+DESIRE (stern; look=card): They change their mind about the ice cream, and they leave it with the cereal. Red. Somebody's got to clean that up. It's always somebody.
+* hide
+DESIRE (warm; look=cam; act=kiss): Go shopping with them, sugar. It's cheaper than a lawyer.

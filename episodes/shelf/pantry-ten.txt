@@ -1,0 +1,10 @@
+kind: pantry
+title: Ten things, and you can always eat
+panel l = list | Ten things in the cupboard | Eggs | Butter | Flour | Rice | Canned tomatoes | Beans | Onions | Garlic | Salt | Something sharp: a lemon or vinegar
+DESIRE (warm; look=cam): If somebody walked out on you with a suitcase, and all he left you was these ten things, honey, you'd be fine. You might be better.
+* show l
+DESIRE (plain; look=card): Eggs. Butter. Flour. Rice. Two cans of tomatoes. Beans. Onions, garlic, salt. And one sharp thing. A lemon, or a bottle of vinegar.
+DESIRE (excited; look=card): Now look what you've got. You've got pancakes. You've got soup. You've got rice and beans, and that's fed half the planet on a Tuesday. You've got eggs in tomato sauce. You've got bread, if you're angry enough to knead.
+DESIRE (dry; look=card): And don't skip the sharp thing. People say, it's missing something. It's a lemon. It's nearly always a lemon.
+* hide
+DESIRE (tender; look=cam): It isn't much money, and it isn't much room. But you open a cupboard and see those ten things looking back at you, and you know you can look after yourself. That's a good feeling. I'd put it up there with love. It's more reliable.

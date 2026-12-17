@@ -1,0 +1,631 @@
+# Lady Desire's recipe box. Copy one to add your own.
+#   = title | kind | line under the title | about how long
+#   in: what she says first            got: how she reads out the ingredients       out: what she says at the end
+#   + how much | what
+#   > step title | what the card says | time | heat | until
+#   : what she says while she does it
+#   allergens: are listed under the recipe on the website
+
+= The Make-Up Pancakes | recipe | Serves 2. They cover for a lot | 25 minutes
+in: You had words last night. I don't need to know what about. I need you to get a bowl.
+got: Flour, sugar, baking powder, and a little salt, because sweet with no salt is just desperate. Milk, one egg, and butter that's already melted. We should all be so lucky.
++ 1½ cups (180 g) | all-purpose flour
++ 2 tbsp | sugar
++ 1 tbsp | baking powder
++ ½ tsp | fine salt
++ 1¼ cups (300 ml) | milk
++ 1 | large egg
++ 3 tbsp | melted butter, plus more for the pan
+> Mix the dry | Whisk the flour, sugar, baking powder and salt in a big bowl.
+: Everything dry goes in first. Get acquainted. Nobody's committed to anything yet.
+> Fold, don't fight | Whisk milk, egg and butter. Pour into the dry and stir until you just can't see flour. Lumps are fine. | 10 min rest
+: Now the wet goes in, and you stop stirring before you think you should. Lumps are fine. I've loved a lump. Then leave it alone for ten minutes. That goes for the batter, and for whoever's still in the bedroom.
+> Wait for the bubbles | Butter the pan. A quarter cup of batter each. Flip when the bubbles pop and stay open. | 2 to 3 min | Medium
+: Medium heat. Not high. High heat burns the outside and leaves the middle raw, and honey, I've dated that. When the bubbles pop and stay open, you flip it. Once.
+> The other side | Cook until golden and springy in the middle. | 1 to 2 min | Medium | Golden
+: One flip. Don't press on it. Pressing doesn't help. It never has.
+out: Put two on their plate and one on yours, and say, I made too many. They'll know. That's an apology with syrup on it.
+allergens: wheat, milk, egg
+
+= The Five-Minute Scramble | quick | Serves 1. Doubles if you behave | 5 minutes
+in: Five minutes. I've had engagements shorter.
+got: Three eggs, butter, salt. That's the whole guest list. Chives, if you're trying to impress somebody, and that somebody can be you.
++ 3 | large eggs
++ 1 tbsp | butter
++ 1 pinch | salt
++ 1 tbsp | chives, snipped, if you like
+> Beat them | Crack the eggs, add the salt, and beat with a fork until there are no streaks.
+: Crack them on something flat, not the edge of the bowl. Keeps the shell out. Now beat them till they're all one color. No streaks. No secrets.
+> Low and slow | Melt the butter until it foams. Pour in the eggs and keep them moving with a spatula. | 2 to 3 min | Low | Soft curds
+: Low heat, and keep it moving. People get impatient and turn it up, and then they're surprised when it's tough. I could stitch that on a pillow.
+> Off early | Take it off while it still looks a little wet. It finishes on the plate. If you're cooking for anybody very young, very old, or expecting, cook it firm all the way. | 30 sec
+: Take it off while it's still a little glossy. It keeps cooking after you've walked away. So will he.
+out: Toast, a fork, done. You just took care of somebody before seven in the morning. I hope it was you.
+allergens: egg, milk
+
+= Day-Old Love | recipe | French toast. Serves 2 | 20 minutes
+in: You've got bread that's gone stale. Good. Fresh bread can't do this. It hasn't been through anything.
+got: Four thick slices of old bread. Two eggs, some milk, a spoon of sugar, cinnamon, vanilla, and a pinch of salt. Butter for the pan. Butter for the soul.
++ 4 thick slices | day-old bread, brioche or plain white
++ 2 | large eggs
++ ¾ cup (180 ml) | milk
++ 1 tbsp | sugar
++ ½ tsp | cinnamon
++ 1 tsp | vanilla
++ 2 tbsp | butter
+> Make the bath | Whisk eggs, milk, sugar, cinnamon, vanilla and a pinch of salt in a wide dish.
+: Whisk it in something wide, so the bread can lie down. It's had a long week.
+> Let it soak | Lay the bread in. Turn it once. | 1 min a side
+: One minute a side. It should be soaked, not falling apart. There's a difference, and I had to learn it in a parking lot.
+> Into the butter | Fry in foaming butter until deep gold on both sides and set in the middle. | 3 to 4 min a side | Medium | Deep gold
+: Medium heat, foaming butter. Listen to that. And leave it alone until it's ready to let go of the pan. If it's sticking, it isn't ready. You hear me? It isn't ready.
+out: See, it had to go a little hard before it could turn out this soft. I'm not saying that's about you. I'm saying eat.
+allergens: wheat, egg, milk
+
+= Hot Mess Eggs | recipe | Shakshuka, from North Africa and the Middle East. Serves 2 | 30 minutes
+in: This next one looks like a disaster and tastes like a decision. It's called shakshuka, it belongs to North Africa and the Middle East, and it's fed better people than us.
+got: An onion, a red pepper, garlic. Cumin and paprika. A can of tomatoes. Four eggs. And bread, or don't even start.
++ 2 tbsp | olive oil
++ 1 | onion, sliced
++ 1 | red pepper, sliced
++ 3 cloves | garlic, chopped
++ 1 tsp each | cumin and paprika
++ 1 can (14 oz, 400 g) | chopped tomatoes
++ 4 | large eggs
+> Soften things up | Cook the onion and pepper in the oil with a pinch of salt until soft and sweet. | 8 to 10 min | Medium
+: Onion and pepper first, low and patient. You can't rush an onion into being sweet. I've stood over one and begged.
+> Wake it up | Stir in the garlic, cumin and paprika. | 1 min | Medium | It smells good
+: Garlic and spices go in for one minute. When the kitchen smells like somebody loves you, that's your minute.
+> Simmer | Add the tomatoes, salt, and a pinch of sugar. Let it thicken. | 10 min | Medium-low
+: Tomatoes. Now it looks like a crime scene. Trust it.
+> Make four nests | Push four dents in the sauce, crack in the eggs, and cover. Firm whites, and firm yolks if you want to be careful. | 5 to 8 min | Low | Whites are set
+: Make a little nest for each one, crack it in, put the lid on, and stop looking. Nothing ever set while somebody was staring at it.
+out: Put the whole pan on the table and tear the bread with your hands. If a person won't eat out of the pan with you, sugar, that's information.
+allergens: egg. Wheat in the bread
+
+= Slept On It | quick | Overnight oats. Serves 1 | 5 minutes, then bed
+in: Here's a breakfast you make while you're still mad, and in the morning it's lovely. If only the rest of it worked like that.
+got: Oats, milk, yogurt, a little honey, and a spoon of chia if you've got it. Fruit's for the morning. Fruit doesn't like to stay over.
++ ½ cup (50 g) | rolled oats
++ ½ cup (120 ml) | milk, any kind
++ ¼ cup (60 g) | plain yogurt
++ 1 tbsp | chia seeds, if you like
++ 1 to 2 tsp | honey or maple syrup
++ 1 handful | berries, for the morning
+> Stir it up | Put everything except the berries in a jar. Stir. Put the lid on.
+: All of it in a jar. Stir it, say what you need to say, and put a lid on it.
+> Walk away | Into the fridge. | Overnight, or 4 hours at least
+: And now you go to bed. You don't send the text. The oats are handling it.
+> Morning | Stir, loosen with a splash of milk, and put the berries on top. It keeps 3 days in the fridge.
+: In the morning it's softened, and I'd bet so have you. Berries on top. Eat it cold, standing up, like a woman with plans.
+out: Most things look better after a night in the fridge. If it doesn't look better in the morning, well. That's an answer too.
+allergens: milk. Oats may carry wheat
+
+= Shredded | recipe | Crispy hash browns. Serves 2 | 25 minutes
+in: You want to take something apart this morning. I can see it. Here's a potato.
+got: Two big russet potatoes, salt, pepper, and oil. And a clean dish towel you're not too fond of.
++ 2 large (1 lb, 450 g) | russet potatoes
++ ½ tsp | salt
++ 3 tbsp | vegetable oil
++ plenty of | black pepper
+> Grate it | Peel and grate on the big holes. Rinse in cold water until it runs clear.
+: Go on. Grate it. Say his name if it helps. Then rinse it till the water's clear. That's the starch leaving. Let it leave.
+> Wring it out | Pile it in a dish towel and twist until no more water comes out. Season.
+: Now wring it. Harder. All that water is what's been keeping it from getting crisp. Cry now, crunch later.
+> Don't touch it | Hot oil. Press into a thin layer. Leave it completely alone. | 6 to 8 min | Medium-high | Brown edges
+: Flat in the pan, and then take your hands off. This is the part everybody gets wrong. They keep checking. You can't get a crust on something you won't leave alone.
+> Flip | Turn it in pieces. Brown the other side. | 5 min | Medium-high
+: Flip it in pieces. It doesn't have to be whole. I'm not.
+out: Salt it while it's hot. Salt sticks when things are hot. So do memories, so let's eat.
+allergens: none of the big ones
+
+= Fold Him | recipe | An omelet for one | 10 minutes
+in: This is an omelet for one. One pan. One fork. Nobody else's opinion.
+got: Three eggs, butter, salt, and something nice to put in the middle. Cheese. Mushrooms you cooked already. Whatever you never got to have, because he didn't care for it.
++ 3 | large eggs
++ 1 tbsp | butter
++ ¼ cup (30 g) | grated cheese
++ 1 pinch | salt
+> Beat it | Beat the eggs and salt until smooth.
+: Beat them well. Think of someone.
+> Pull the edges in | Melt the butter. Pour in the eggs. Pull the set edges to the middle and let the wet run out. | 1 to 2 min | Medium
+: Pull the edges into the middle, and let the runny part find its way out. That's all therapy is, sugar.
+> Fill half | When it's barely set on top, put the cheese on one half only. | 30 sec | Low
+: Half. Only fill half. You overfill it, it splits. Learned that with a closet and a man named Gerald.
+> Fold and slide | Fold the bare half over. Slide it onto a plate. | 30 sec
+: And fold. Look at that. Closed. Neat. Nothing falling out the sides.
+out: You see a person eating a hot omelet by themselves, don't you feel sorry for them. They're winning.
+allergens: egg, milk
+
+= Gone Soft | recipe | Banana bread. One loaf | 1 hour 15 minutes
+in: Look at those bananas. Spotty. Soft. Past it, some would say. That's exactly when they get sweet.
+got: Three bananas nobody else wanted. Melted butter, sugar, one egg, vanilla. Baking soda, salt, and a cup and a half of flour.
++ 3 | very ripe bananas
++ ⅓ cup (75 g) | melted butter
++ ¾ cup (150 g) | sugar
++ 1 | large egg
++ 1 tsp | vanilla
++ 1 tsp | baking soda
++ ¼ tsp | salt
++ 1½ cups (180 g) | all-purpose flour
+> Warm the oven | Heat it to 350°F (175°C). Butter a loaf pan.
+: Three fifty. Let it get properly hot before you put anything in. I've been put in a cold oven. Nobody rises.
+> Mash | Mash the bananas. Stir in butter, sugar, egg and vanilla.
+: Mash them with a fork. It's a terrible look, and it's the best part of my day.
+> Barely mix | Add the baking soda, salt and flour. Stir until it just comes together.
+: Flour goes in last, and you stop the second it comes together. You keep working it, it gets tough. It isn't complicated. People just can't stop.
+> Bake | Bake until a toothpick in the middle comes out clean. Cover with foil if the top gets dark. | 50 to 60 min | 350°F | Toothpick is clean
+: An hour, about. Stick a toothpick in the middle. If it comes out clean, you're done. If it comes out messy, you give it more time. Wouldn't that be a nice way to run things?
+out: Let it cool ten minutes before you cut it. Wrap up half for a neighbor. That's how you find out you have neighbors.
+allergens: wheat, milk, egg
+
+= Drop Everything Biscuits | recipe | Makes about 10 | 25 minutes
+in: You don't roll these. You don't cut these. You drop them, and they land fine. Remember that.
+got: Flour, baking powder, salt, a little sugar. Cold butter. I mean cold. And buttermilk.
++ 2 cups (240 g) | all-purpose flour
++ 1 tbsp | baking powder
++ 1 tsp | salt
++ 1 tbsp | sugar
++ ½ cup (115 g) | very cold butter, in small cubes
++ 1 cup (240 ml) | cold buttermilk
+> Get it hot | Heat the oven to 425°F (220°C). Line a tray.
+: Four twenty-five. These like it hot. I don't judge.
+> Rub in the butter | Mix the dry things. Rub in the cold butter until it's crumbs and peas.
+: Fingertips. Quick. You want little lumps of cold butter in there. When it hits the oven they turn to steam, and that's what gives it layers. Cold heart, hot room, layers. That's just science.
+> Stir and drop | Stir in the buttermilk until it barely holds. Drop big spoonfuls on the tray.
+: In goes the buttermilk. It's a mess. Leave it a mess. And now, drop. Don't shape it. Don't apologize for it.
+> Bake | Bake until golden on top. | 13 to 16 min | 425°F | Golden
+: A quarter of an hour. Put your feet up. Put your phone down. Put it in a drawer.
+out: Split one while it's still too hot and put butter on it. Don't share the first one. The first one's the cook's. I think that's the law.
+allergens: wheat, milk
+
+= The Getaway Burrito | recipe | Makes 2. You can eat it while leaving | 20 minutes
+in: This one's portable. I'm not saying why that matters. I'm saying keep your keys where you can find them.
+got: Two big tortillas, four eggs, a can of black beans, cheese, salsa, and an avocado if you've got the money.
++ 2 large | flour tortillas
++ 4 | large eggs
++ ½ cup (90 g) | black beans, rinsed
++ ½ cup (60 g) | grated cheddar
++ ½ | avocado, sliced
++ 4 tbsp | salsa
+> Warm the beans | Warm the beans in a pan with a pinch of cumin and salt. Set aside. | 2 min | Medium
+: Beans first. Rinse them. Nobody needs what they came with.
+> Scramble | Scramble the eggs in a little butter until just firm. | 3 min | Medium-low | Just firm
+: Now the eggs, a bit firmer than usual. This is a burrito. It needs to hold itself together in public.
+> Warm the tortillas | Dry pan. They should puff and go soft. | 20 sec a side | High
+: Warm the tortilla. A cold tortilla cracks the moment you ask it to bend. I've known some.
+> Wrap | Fill the middle third. Fold in the sides. Roll it away from you, tight.
+: Fold the sides in first. Then roll, and tuck as you go. Everything stays inside. Don't look back.
+out: Wrap it in foil. Now you can walk out of any kitchen in the world with your breakfast and your dignity.
+allergens: wheat, egg, milk
+
+= The Week After Soup | comfort | Tomato soup. Serves 4, or one person for four days | 40 minutes
+in: This is for the week after. You know which week. You don't have to be good company. You only have to open a can.
+got: Butter, an onion, garlic. Two cans of tomatoes. Some stock. A pinch of sugar, because the tomatoes are having a hard time too. Cream at the end, if you need holding.
++ 3 tbsp | butter
++ 1 large | onion, chopped
++ 3 cloves | garlic, smashed
++ 2 cans (800 g) | whole tomatoes
++ 2 cups (480 ml) | vegetable stock
++ 1 tsp | sugar
++ ¼ cup (60 ml) | cream, if you like
+> Onions and butter | Cook the onion in the butter with a pinch of salt until it goes see-through. | 8 min | Medium-low
+: Onion, butter, low. If you're going to cry, do it now. You've got an alibi.
+> Everything in | Add garlic, tomatoes, stock and sugar. Simmer. | 20 min | Medium-low
+: Then everything goes in, and it looks after itself for twenty minutes. Let something else do the work today.
+> Make it smooth | Let it cool a little. Blend until smooth, with the lid vented and a towel over it. Stir in the cream.
+: Let it cool down before it goes in the blender. Hot soup in a closed blender goes off like my second wedding. Leave the lid cracked, and put a towel over the top.
+> Taste | Salt. Pepper. More salt. Into the fridge within 2 hours. It keeps 4 days.
+: Taste it. It needs salt. It's all right if it already has some.
+out: There's enough for four days. By the fourth day you'll have slept once and laughed at something stupid. I've run the numbers. Four days.
+allergens: milk
+
+= Grilled Cheese, No Questions | comfort | Serves 1 | 10 minutes
+in: I'm not going to ask how you are. I'm going to make you a grilled cheese.
+got: Two slices of bread. Cheese, more than you'd tell a doctor. And here's my secret. Mayonnaise. On the outside.
++ 2 slices | good sturdy bread
++ 2 to 3 slices (60 g) | cheddar, or whatever melts
++ 1 tbsp | mayonnaise, or soft butter
+> Build it | Cheese inside. Spread the mayonnaise thinly on the outside.
+: Mayonnaise on the outside. I know. Trust me. It browns evenly, and it doesn't tear the bread. It's softer than butter is, first thing in the morning. So am I.
+> Low heat | Cook slowly, pressing gently now and then. | 4 min a side | Medium-low | Deep gold
+: Medium-low. If you rush it, the outside burns and the cheese never melts. And then you've got something that looks finished and isn't. We've all brought one home.
+> Cut it | Corner to corner. | 
+: Corner to corner. It tastes better. I can't prove it, and I won't hear about it.
+out: Eat it in a blanket. That isn't giving up. That's maintenance.
+allergens: wheat, milk, egg
+
+= The Long Hug | drink | Real hot chocolate. Serves 2 | 8 minutes
+in: Sometimes a person needs a hug that lasts about twenty minutes and doesn't ask for anything. This is that.
+got: Milk. Real chocolate, the dark kind. A spoon of cocoa, a spoon of sugar, and the smallest pinch of salt.
++ 2 cups (480 ml) | whole milk
++ 3 oz (85 g) | dark chocolate, chopped
++ 1 tbsp | cocoa powder
++ 1 tbsp | sugar
++ 1 tiny pinch | salt
+> Warm it | Heat the milk until it steams. Don't boil it. | 4 min | Medium-low | Steaming
+: Warm, not boiling. When it starts to steam and goes quiet at the edges, that's the moment.
+> Whisk it in | Whisk in the cocoa, sugar, salt and chocolate until smooth and a little frothy. | 2 min | Low
+: Now the chocolate. Keep whisking. Nothing's melting by itself this morning, we've got to help it along.
+> Two cups | Pour from up high, for the foam.
+: Pour it from high up. It makes foam, and it makes you look like you know things.
+out: Both hands round the cup. That's the rule. You can't hold a phone with both hands round a cup. I did that on purpose.
+allergens: milk
+
+= The Cold Shoulder | drink | Cold brew coffee. About 4 cups | 5 minutes, then 12 hours
+in: Hot coffee's in a hurry. This is for people who can wait, and people who are making somebody else wait.
+got: Coffee, ground coarse. Cold water. That's it. Time does the rest.
++ 1 cup (85 g) | coarsely ground coffee
++ 4 cups (1 liter) | cold water
+> Stir | Stir the coffee into the water until it's all wet.
+: Stir it once, so nobody's left dry. Then you're finished talking to it.
+> Leave it | Cover. Into the fridge. | 12 to 16 hours
+: Twelve hours. No heat, no bother, and it comes out smoother than you'd believe. Silence works on coffee. It's less reliable on husbands.
+> Strain | Strain through a fine sieve, then a paper filter. Keeps a week, cold.
+: Strain it twice. The first time for the big disappointments, the second for the small ones.
+> Half and half | It's strong. Mix it with the same amount of water or milk, over ice.
+: And it's strong, now. Cut it in half with milk or water. It's got a lot of feelings, and you only want some of them.
+out: Pour it over ice, put on your sunglasses, and don't explain.
+allergens: none on its own
+
+= Chai, the Proper Way Round | drink | Masala chai, from India. Serves 2 | 12 minutes
+in: This one's from India, where a cup of tea comes with opinions. Every family's got their own, and every one of them's right.
+got: Black tea, strong. Milk, water, sugar. Fresh ginger and cardamom, crushed up with something heavy. A stick of cinnamon if you're feeling fancy.
++ 1½ cups (360 ml) | water
++ 1 cup (240 ml) | whole milk
++ 4 | green cardamom pods, crushed
++ 1 inch | fresh ginger, crushed
++ 1 small stick | cinnamon
++ 1 tbsp | strong loose black tea
++ 1 tbsp | sugar, or to taste
+> Boil the spices | Simmer water, ginger, cardamom and cinnamon. | 5 min | Medium
+: Smash the ginger and the cardamom first. Really smash them. You can't just show up whole and expect to be interesting.
+> Tea | Add the tea and sugar. Simmer. | 2 min | Medium
+: Tea in, sugar in. It should look too dark. It should look like it's got a past.
+> Milk | Add the milk. Bring it up until it climbs the pan, then take it off. Watch it. | 3 min | Medium | It climbs
+: And now the milk, and don't you turn your back. It'll sit there like an angel, and the second you check your phone, it's all over the stove.
+> Strain | Strain into cups.
+: Strain it, and drink it hot.
+out: My neighbor taught me that one, and she watched me do it four times before she said it was fine. Fine. I've never been so proud.
+allergens: milk
+
+= Fun Guys | recipe | Mushrooms on toast. Serves 2 | 15 minutes
+in: Mushrooms. They grow in the dark, nobody believes in them, and look how they turn out.
+got: Half a pound of mushrooms, butter, garlic, thyme if you've got it. Two thick slices of toast. And a squeeze of lemon, to wake everybody up.
++ 8 oz (225 g) | mushrooms, thickly sliced
++ 2 tbsp | butter
++ 1 tbsp | olive oil
++ 1 clove | garlic, chopped
++ a few sprigs | thyme
++ 2 thick slices | toast
++ 1 squeeze | lemon
+> Give them room | Hot pan, oil, mushrooms in one layer. Don't stir. Don't salt yet. | 4 min | High | Brown underneath
+: Hot pan, one layer, and don't crowd them. You crowd a mushroom, it sweats and sulks. Same as anybody.
+> Now be nice | Turn them. Add butter, garlic, thyme and salt. | 3 min | Medium
+: Once they've got some color, then you bring the butter. Then the garlic. Romance comes after character.
+> Toast | Pile them on hot toast. Squeeze of lemon.
+: Onto the toast, and lemon over the top. It tastes like a restaurant that takes itself seriously.
+out: Ten minutes ago that was a box of mushrooms. Don't tell me people can't change. Mushrooms can.
+allergens: milk, wheat
+
+= The Big Dramatic Pancake | date | A Dutch baby. Serves 2 to 3 | 30 minutes
+in: Somebody's coming for breakfast, or somebody stayed. Either way, you want an entrance. This thing puffs up like my Aunt Colette at a funeral.
+got: Three eggs, flour, milk, a little sugar, vanilla, and butter. You need a heavy pan that can go in the oven.
++ 3 | large eggs, not cold
++ ½ cup (60 g) | all-purpose flour
++ ½ cup (120 ml) | milk, not cold
++ 1 tbsp | sugar
++ 1 tsp | vanilla
++ 3 tbsp | butter
+> Pan in first | Put an oven-safe skillet in the oven and heat both to 425°F (220°C).
+: The empty pan goes in while the oven heats. It's got to be hot before the batter ever meets it. First impressions.
+> Blend | Blend or whisk everything except the butter until smooth.
+: Whisk it till it's perfectly smooth. This one, you don't want lumps. Every recipe's got its own standards.
+> Butter, batter, door | Use oven gloves. Melt the butter in the hot pan, pour in the batter, shut the door. | 15 to 18 min | 425°F | Puffed and brown
+: Gloves on. That handle will hurt you and not feel bad about it. Butter in, batter in, shut the door. And don't open it to look. It can tell.
+> Serve it fast | It sinks in a minute. Lemon and powdered sugar.
+: Get it to the table quick, because it's going to deflate. Everybody does. The point is they saw it.
+out: And that's how you make three eggs look like an occasion. Say, oh, this? It's nothing. Practice that.
+allergens: egg, wheat, milk
+
+= Clusters | recipe | Granola. About 6 cups | 45 minutes
+in: Granola. It's oats with commitment issues. They want to cling together, and they want to fall apart. We can help.
+got: Three cups of oats, a cup of nuts, some seeds. Oil, maple syrup, salt, cinnamon. Dried fruit after. After, honey, or it turns to gravel.
++ 3 cups (300 g) | rolled oats
++ 1 cup (120 g) | nuts, roughly chopped
++ ½ cup (70 g) | seeds
++ ⅓ cup (80 ml) | neutral oil
++ ½ cup (120 ml) | maple syrup
++ ½ tsp | salt
++ 1 tsp | cinnamon
++ ½ cup | dried fruit, at the end
+> Coat it | Heat the oven to 300°F (150°C). Stir everything except the fruit until it all shines.
+: Three hundred, nice and low. Stir till every oat's shining. Nobody gets left out.
+> Press it | Press it flat on a lined tray. Really press.
+: Now press it down with the back of the spoon. That's how you get clusters. A little pressure, applied evenly, and then you back off.
+> Bake | Bake until golden. Turn the tray once. | 35 to 40 min | 300°F | Golden
+: Turn the tray around halfway. Don't stir. You want it to bond.
+> Leave it | Let it go completely cold before you touch it. Then break it up and add the fruit. | 1 hour
+: And now the hard part. You leave it until it's cold. It comes out soft, and everybody panics. It firms up when it cools off. A lot of us do.
+out: Jar it up. Give one to somebody who didn't ask for anything. Those are the ones to feed.
+allergens: nuts. Oats may carry wheat
+
+= The Friday Waffle | date | Makes 6 to 8 | 25 minutes
+in: A waffle is a pancake that went and got some structure in its life.
+got: Flour, baking powder, sugar, salt. Two eggs, and we're splitting them up. Milk, and a whole half cup of melted butter, because I'm not here to waste your morning.
++ 1¾ cups (210 g) | all-purpose flour
++ 1 tbsp | baking powder
++ 1 tbsp | sugar
++ ½ tsp | salt
++ 2 | large eggs, separated
++ 1¾ cups (420 ml) | milk
++ ½ cup (115 g) | melted butter
+> Split up | Separate the eggs. Whisk the whites until they stand up in soft peaks.
+: Whites in one bowl, yolks in another. It's a separation. It's amicable. And look what the whites can do by themselves. Standing up on their own.
+> Mix the rest | Whisk the dry things. Stir in yolks, milk and butter until just mixed.
+: Everything else goes together, easy, easy. Few lumps. We've talked about lumps.
+> Back together | Fold in the whites gently. | 
+: And now they come back together, but lightly. You fold. Fold from underneath. They're better for the time apart, and don't you dare quote me to your ex.
+> Iron | Cook in a hot, oiled waffle iron until the steam stops. | 4 to 5 min | Hot | No more steam
+: Close it, and wait. When it stops steaming, it's done. That's true of the waffle. With a person you give it another day.
+out: Strawberries, cream, whatever you've got. Every little square holds its own syrup. That's what I call boundaries.
+allergens: wheat, egg, milk
+
+= Leftovers With Potential | quick | Egg fried rice. Serves 2 | 10 minutes
+in: Cold rice from last night. Don't you look down on it. It's the only rice that can do this job.
+got: Two cups of cold cooked rice. Two eggs. Scallions, some peas, soy sauce, and a little sesame oil to finish.
++ 2 cups (320 g) | cold cooked rice
++ 2 | large eggs, beaten
++ 2 tbsp | neutral oil
++ 3 | scallions, sliced
++ ½ cup (70 g) | frozen peas
++ 1 tbsp | soy sauce
++ 1 tsp | sesame oil
+> A word about rice | Cooked rice goes in the fridge within an hour and gets eaten the next day. Never leave it out overnight.
+: Serious for a second. Rice that's sat out all night can make you very ill, and frying it won't fix it. Into the fridge within the hour, and eat it the next day. Okay. Back to being charming.
+> Eggs | Scramble the eggs in half the oil. Take them out. | 1 min | High
+: Eggs first. In, out. They'll be back. I love an exit when you know they're coming back.
+> Rice | Rest of the oil. Rice in. Break up the lumps and let it sit, then toss. | 3 min | High | Steaming hot
+: Now the rice, good and hot. Let it sit a second, let it catch some color, then toss it. It ought to be steaming all the way through.
+> Everybody in | Peas, scallions, soy sauce, eggs. Sesame oil at the end. | 2 min | High
+: Everybody in. Soy around the edge of the pan, so it sizzles. And sesame oil last, like perfume. A little. Not like my cousin.
+out: Ten minutes, and it was sitting in the back of the fridge all along. I'm not saying text him. I'm saying check your fridge.
+allergens: egg, soy, wheat in the soy sauce, sesame
+
+= One Mug, No Witnesses | forone | A chocolate cake for one | 3 minutes
+in: It's one person, it's one mug, and it's three minutes. I don't need a birthday, and neither do you.
+got: Flour, sugar, cocoa, a little baking powder, salt. Milk, oil, vanilla. And a few chocolate chips, for morale.
++ 4 tbsp (30 g) | all-purpose flour
++ 3 tbsp | sugar
++ 2 tbsp | cocoa powder
++ ¼ tsp | baking powder
++ 1 pinch | salt
++ 4 tbsp (60 ml) | milk
++ 2 tbsp | neutral oil
++ 1 tbsp | chocolate chips
+> In the mug | Stir the dry things in a big mug. Stir in the milk and oil until smooth. Chips on top.
+: A big mug. Bigger. It's going to rise, and it doesn't care about your microwave. Dry things first, then wet, and get into the corners.
+> Zap | Microwave on high. Start with 60 seconds, then 10 more at a time. | 60 to 90 sec | High | Just set on top
+: One minute, and look at it. It should be just set. You can always give it ten more seconds. You can't take ten seconds back. Lord knows.
+> Wait | It's very hot in the middle. | 2 min
+: Two minutes to cool down. The middle of that is lava. I have lost the roof of my mouth to love.
+out: One spoon. And if anybody walks in, you say, I only made one. And you say it with your whole chest.
+allergens: wheat, milk
+
+= Rice and Patience | comfort | Plain rice porridge, eaten all over East and Southeast Asia. Serves 4 | 1 hour 15 minutes
+in: Half the world knows what to make for somebody who can't face food. It's called congee, or jook, or cháo, or a dozen other names. It's rice, and water, and not being in a hurry.
+got: One cup of rice. Nine or ten cups of water or stock. Ginger. Salt. Then whatever you like on top. Scallions, an egg, a little soy.
++ 1 cup (200 g) | white jasmine or short-grain rice, rinsed
++ 9 cups (2 liters) | water or chicken stock
++ 1 inch | ginger, sliced
++ 1 tsp | salt
++ to finish | scallions, soy sauce, a soft egg
+> Bring it up | Rice, liquid and ginger to a boil. Stir, so nothing sticks. | 10 min | High
+: All of it in one pot. One cup of rice and a swimming pool. It looks wrong. Keep going.
+> Let it fall apart | Low, with the lid tilted. Stir now and then. | 1 hour | Low | Thick and creamy
+: Then low, for an hour. Stir it when you walk by. The rice is going to come apart, and that's the whole idea. It comes apart and it turns into something that can hold you up.
+> Finish | Salt it. Top it. Thin it with hot water if it's too thick.
+: Salt it, and put something bright on top. Doesn't have to be much.
+out: If you're making this for somebody who's sad, don't ask if they want it. Just put it down near them, and go do the dishes.
+allergens: none on its own. Soy and egg in the toppings
+
+= What's in There Anyway | recipe | Frittata. Serves 4 | 25 minutes
+in: Open the fridge. Look at all that. Half a pepper. Three mushrooms. The end of a cheese. A lot of people would see nothing. I see a frittata.
+got: Eight eggs, a splash of milk, two cups of whatever vegetables are on their last legs, and some cheese. And a pan that can go in the oven.
++ 8 | large eggs
++ ¼ cup (60 ml) | milk or cream
++ 2 cups | vegetables, chopped small
++ ¾ cup (75 g) | grated cheese
++ 2 tbsp | olive oil
++ ½ tsp | salt
+> Cook the strays | Heat the oven to 375°F (190°C). Soften the vegetables in the oil until they stop giving off water. | 8 min | Medium
+: Cook the vegetables first, and cook the water out of them. If you skip that, it weeps on the plate. One of us at the table's enough.
+> Pour | Beat the eggs, milk and salt. Pour over. Scatter the cheese. | 2 min | Medium
+: Eggs over the top. Everybody's in the same pan now. They didn't have a thing in common ten minutes ago.
+> Oven | Bake until it's set in the middle and doesn't wobble. That's 160°F (71°C) if you've got a thermometer. | 10 to 14 min | 375°F | No wobble
+: Into the oven till the middle stops wobbling. Use gloves when it comes out. Put the glove on the handle and leave it there, or you'll forget. I've got the scar.
+out: Hot, cold, for breakfast, for lunch, out of the fridge at midnight. Keeps three days. That's a better offer than most I've had.
+allergens: egg, milk
+
+= Cinnamon Toast for the Brokenhearted | quick | Serves 1 | 5 minutes
+in: This is the first thing anybody ever made me when I was sad. I was six. It was about a horse.
+got: Bread. Soft butter. Sugar and cinnamon, mixed together like they've never been apart.
++ 2 slices | bread
++ 1 tbsp | soft butter
++ 1 tbsp | sugar
++ ½ tsp | cinnamon
+> Mash it | Mash the butter, sugar, cinnamon and a tiny pinch of salt into a paste.
+: Don't butter it and sprinkle. Mash it all together first. Then it goes on in one go, right to the edges. The edges matter. People forget about the edges.
+> Broil | Spread on the bread and broil on the middle shelf until it bubbles. Don't leave the room. | 2 to 3 min | Broil | Bubbling
+: Under the broiler, and stay right there. It goes from golden to a phone call with the fire department in about nine seconds.
+> Wait | Let the sugar set before you bite it. | 1 min
+: Let it sit. The sugar goes crisp. There's a lid of it, and you crack through. That's the good part.
+out: It won't fix it. I'm not going to lie to you. But it's hard to be completely sad while something's crunching.
+allergens: wheat, milk
+
+= Salt, Lime, Attitude | quick | Avocado toast with a temper. Serves 1 | 6 minutes
+in: I know. Avocado toast. Roll your eyes, get it out of your system. Now let me show you how to do it like you mean it.
+got: Good bread, one ripe avocado, half a lime, flaky salt, and chili flakes. An egg if you're hungry.
++ 1 thick slice | sourdough
++ ½ to 1 | ripe avocado
++ ½ | lime
++ 1 big pinch | flaky salt
++ 1 pinch | chili flakes
+> Toast it hard | Toast the bread darker than you'd usually dare.
+: Toast it dark. It's got to carry something soft all by itself. You know the feeling.
+> Smash on the toast | Scoop the avocado straight on. Smash with a fork. Keep it lumpy.
+: Straight onto the bread. Don't make a paste. A little texture. You want to know you're eating it.
+> Dress it | Lime, salt, chili. In that order. More than you think.
+: And now be generous. Lime. Salt. Chili. An avocado on its own is a very nice person with nothing to say. This is the conversation.
+out: Six minutes. And if anybody tells you that's why you can't afford a house, sugar, you send them to me.
+allergens: wheat
+
+= The Stovetop Mac | comfort | Serves 2, or one person having a night | 15 minutes
+in: This isn't from a box. It takes the same time as the box. I did the test. I was going through something.
+got: Macaroni. Evaporated milk, which is the whole trick. Sharp cheddar, and you grate it yourself. Mustard. Butter.
++ 8 oz (225 g) | macaroni
++ ¾ cup (180 ml) | evaporated milk
++ 6 oz (170 g) | sharp cheddar, freshly grated
++ 1 tsp | mustard
++ 1 tbsp | butter
++ to taste | salt and black pepper
+> Boil it | Cook the pasta in salted water. Save a cup of the water. Drain. | As the packet says | High
+: Salt the water. Save a mugful before you drain it. You always want to keep a little something back.
+> Milk | Pasta back in the pot. Add the evaporated milk, butter and mustard. | 1 min | Low
+: Evaporated milk. It's got the proteins that keep the sauce smooth, so it doesn't split on you. Finally, somebody who doesn't split on you.
+> Cheese, a handful at a time | Off the heat. Stir in the cheese a handful at a time until it's glossy. Loosen with the pasta water.
+: Off the heat. If it's too hot, cheese panics and goes grainy. One handful at a time, and stir. Let it get used to you.
+out: Eat it out of the pot. I'll look away. Actually no I won't. I'm proud of you.
+allergens: wheat, milk, mustard
+
+= Pink and Furious | drink | A berry smoothie. Serves 1 | 3 minutes
+in: Some mornings you can't chew. I respect that. We'll drink it.
+got: Frozen berries. Half a banana. Yogurt, milk, and a spoon of peanut butter, so it stays with you. Something should.
++ 1 cup (140 g) | frozen mixed berries
++ ½ | banana
++ ½ cup (120 g) | plain yogurt
++ ½ cup (120 ml) | milk
++ 1 tbsp | peanut butter
+> Liquids first | Milk and yogurt in the blender, then the fruit, then the peanut butter.
+: Liquid goes in first. Otherwise the blades just spin around in the air, making noise and getting nowhere. And I've been to those meetings.
+> Blend | Lid on. Start slow, then all the way up. | 45 sec
+: Lid on. I'm going to say it twice. Lid on. I had a pink ceiling for most of a year.
+out: Look at that color. That's not a smoothie, that's a mood. Go on. Go get them.
+allergens: milk, peanut
+
+= The Second Chance Muffins | recipe | Blueberry. Makes 12 | 40 minutes
+in: Muffins are cupcakes that got up early and went to work. I respect a muffin.
+got: Flour, sugar, baking powder, salt. Oil, milk, two eggs. And blueberries, frozen's fine, don't thaw them.
++ 2 cups (240 g) | all-purpose flour
++ ¾ cup (150 g) | sugar
++ 1 tbsp | baking powder
++ ½ tsp | salt
++ ⅓ cup (80 ml) | neutral oil
++ 2 | large eggs
++ ¾ cup (180 ml) | milk
++ 1½ cups (220 g) | blueberries
+> Heat and line | Heat the oven to 400°F (200°C). Line a 12-hole muffin tin.
+: Four hundred. Paper cases in the tin. Give everybody their own room.
+> Dry, then berries | Mix the dry things. Toss the berries in, so they get a coat of flour.
+: Toss the berries through the flour first. They'll hold on better. Otherwise they all sink to the bottom together, and I've seen families do that.
+> Just enough | Whisk oil, eggs and milk. Stir into the dry until you can't see flour. Stop.
+: Wet into dry, and about twelve stirs. If you're enjoying it, you've gone too far.
+> Bake | Bake until the tops spring back and a toothpick comes out clean. | 18 to 22 min | 400°F | Springs back
+: Twenty minutes. Press the top with your finger. If it springs back, it's ready. If it doesn't spring back, it needs time. Nobody ever put it better than a muffin.
+out: Put six on the table and six in the freezer. That's called believing in next week.
+allergens: wheat, egg, milk
+
+= Corn and Circumstance | recipe | Skillet cornbread. Serves 6 | 35 minutes
+in: Everybody's grandmother's was right, and everybody else's was wrong. So I'm just going to tell you mine and go hide behind the counter.
+got: Cornmeal, flour, a little sugar. Don't write in. Baking powder, baking soda, salt. Buttermilk, two eggs, and butter.
++ 1¼ cups (190 g) | yellow cornmeal
++ ¾ cup (90 g) | all-purpose flour
++ 2 tbsp | sugar, or none
++ 2 tsp | baking powder
++ ½ tsp | baking soda
++ 1 tsp | salt
++ 1⅓ cups (320 ml) | buttermilk
++ 2 | large eggs
++ 6 tbsp (85 g) | butter
+> Pan in the oven | Put a 10-inch oven-safe skillet in the oven. Heat both to 425°F (220°C).
+: The pan goes in empty, and it gets hot, and that's where your crust comes from. Nothing gets a good crust off a cold start.
+> Mix | Whisk the dry. Stir in the buttermilk and eggs until just combined.
+: Stir it together, not too much. You know my views.
+> Butter the pan | With oven gloves, melt the butter in the hot pan. Stir most of it into the batter. | 1 min
+: Gloves. Butter in the pan. It'll foam up and carry on. Swirl it all round, and tip most of it into the bowl. Leave some behind for the crust.
+> Bake | Pour it in. It should sizzle. Bake until gold and firm in the middle. | 20 to 25 min | 425°F | Firm middle
+: Hear that sizzle when it goes in? That's applause.
+out: If you're from a place that puts no sugar in, leave it out. I'm not going to fight you. I've lost two friends and a cousin over this bread.
+allergens: wheat, milk, egg
+
+= The Quiet One | comfort | Chicken and rice soup. Serves 4 | 45 minutes
+in: Nobody's ever been too sad for this one. Too tired, maybe. So get somebody else to read the card.
+got: Chicken thighs, an onion, carrots, celery, garlic. A cup of rice. Good stock. And a lemon. You knew there'd be a lemon.
++ 1 lb (450 g) | boneless chicken thighs
++ 1 tbsp | olive oil
++ 1 | onion, chopped
++ 2 each | carrots and celery sticks, chopped
++ 2 cloves | garlic, chopped
++ 8 cups (2 liters) | chicken stock
++ ¾ cup (150 g) | white rice
++ 1 | lemon
+> Start soft | Cook onion, carrot, celery and garlic in the oil with a pinch of salt. | 8 min | Medium | Soft
+: Vegetables first, nice and slow. Don't wash the chicken. It doesn't clean it, it only gets it all over your sink. Wash your hands instead.
+> Chicken in | Add stock and chicken. Simmer gently until it reads 165°F (74°C) in the thickest part. | 15 to 20 min | Medium-low | 165°F inside
+: In goes the chicken and the stock. Gentle. Put a thermometer in the thick part. One sixty-five. We don't guess, not with chicken, and not with anybody's feelings.
+> Rice | Take the chicken out. Add the rice and simmer. Shred the chicken. | 15 min | Medium-low | Rice is tender
+: Lift it out, and let the rice go in while you pull the chicken apart with two forks. It should want to come apart by now.
+> Back together | Chicken back in. Lemon juice, salt, pepper. Leftovers in the fridge within 2 hours.
+: Everybody back in the pot. And now the lemon. Taste it before, and taste it after. See? It was a lemon.
+out: Take a jar of it to somebody. Don't stay. Just hang it on the doorknob and text them, look on your door.
+allergens: celery
+
+= Peach, Please | date | Baked oatmeal. Serves 4, or 2 twice | 45 minutes
+in: This one's for when they're still asleep. You put it in the oven and you go back to bed, and the house does the flirting.
+got: Oats, milk, an egg, maple syrup, butter. Cinnamon. And a can of peaches, because it isn't always July.
++ 2 cups (200 g) | rolled oats
++ 1 tsp | baking powder
++ 1 tsp | cinnamon
++ ½ tsp | salt
++ 1¾ cups (420 ml) | milk
++ 1 | large egg
++ ¼ cup (60 ml) | maple syrup
++ 2 tbsp | melted butter
++ 1 can (15 oz, 425 g) | sliced peaches, drained
+> Peaches down | Heat the oven to 375°F (190°C). Butter a baking dish. Lay half the peaches in.
+: Butter the dish, and lay some peaches on the bottom. It's a surprise. Everybody ought to have one thing underneath that they didn't mention.
+> Mix and pour | Stir the dry things. Whisk the wet things. Put the oats on the peaches and pour the wet over.
+: Oats over the top, then the milk and the egg and all of it. It'll look like soup. It's always like that at the start.
+> Bake | Rest of the peaches on top. Bake until set and gold. | 35 to 40 min | 375°F | Set in the middle
+: Forty minutes. Now go back to bed. I'm serious. Set a timer and go be warm.
+out: They're going to come down the stairs following that smell, with their hair all wrong. Remember that face. That's the one you marry.
+allergens: milk, egg. Oats may carry wheat
+
+= The Sensible Egg | quick | Soft-boiled, with toast soldiers. Serves 1 | 8 minutes
+in: You want something that's exactly the same every single time? It's an egg and a clock. That's it. It's the only thing in my life that ever kept to a schedule.
+got: One egg, or two. Toast. Butter. Salt. And a timer, because you aren't going to remember.
++ 2 | large eggs, from the fridge
++ 2 slices | toast, buttered
++ 1 pinch | salt
+> Boil first | Bring a small pan of water to a proper boil. Lower the eggs in on a spoon. |  | High
+: The water boils first. Then the eggs go in, on a spoon, easy. You drop it, it cracks. You'd crack too.
+> Watch the clock | 6½ minutes for a runny yolk. 9 for jammy. 12 for firm, which is the one for the very young, the old, and anybody expecting. | 6½ min | Gentle boil
+: Six and a half minutes for runny. Nine for jammy. Twelve for firm. And that isn't a mood, that's a clock. I find that very restful.
+> Cold water | Straight into cold water so it stops. | 30 sec
+: Into cold water, or it keeps on cooking. Knowing when to stop is one thing. You've got to actually stop.
+out: Cut the toast in strips, and dip. Nobody has ever been in a fight while dipping a soldier. I'd like to see the United Nations try it.
+allergens: egg, wheat, milk
+
+= Lemon, Ginger, Never Mind | drink | Serves 2 | 10 minutes
+in: This is for when you've been talking all day, and nobody heard you, and now your throat hurts and so does the rest of you.
+got: Fresh ginger. A lemon. Honey. Hot water. It doesn't cure a thing. It's just nice.
++ 2 inches | fresh ginger, sliced thin
++ 3 cups (700 ml) | water
++ 1 | lemon
++ 1 to 2 tbsp | honey
+> Simmer | Simmer the ginger in the water. | 8 min | Medium-low
+: Slice it thin, you don't even need to peel it. Let it simmer till the window steams up. Then you can write something rude on the window.
+> Off the heat | Take it off the heat. Squeeze in the lemon. Stir in the honey. No honey for babies under one.
+: Off the heat, and then the lemon, and then the honey. Not for a baby, honey isn't safe for the little ones. But you're not a baby. You're just acting like one, and you're allowed.
+out: Sip it. Don't say anything for ten minutes. If they ask what's wrong, point at your throat.
+allergens: none of the big ones

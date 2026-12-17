@@ -1,0 +1,13 @@
+kind: letters
+title: He ate my leftovers
+panel l = letter | I labeled it. I put my name on it. I put the date on it. I put a little drawing on it. He ate it. He says it's only lasagna. | Betrayed in Boise | A letter written for the show
+DESIRE (dry; look=cam): I've already got my shoes on. Read it to me again.
+* show l
+DESIRE (plain; look=card): I labeled it. I put my name on it. I put the date on it. I put a little drawing on it. He ate it. He says it's only lasagna. Signed, Betrayed, in Boise.
+* hide
+* beat 1.4
+DESIRE (stern; look=cam): Only lasagna.
+DESIRE (grand; look=cam; act=chop): Lasagna is four hours! Lasagna is a sauce, and another sauce, and a decision about noodles! There's no such thing as only lasagna!
+DESIRE (plain; look=cam): But here's what you're mad about. You asked for one small thing, in writing, with art, and he decided it didn't count. That's the part that tastes bad.
+DESIRE (warm; look=cam): So you tell him that. Not, you ate my lunch. You tell him, I told you something mattered to me, and you laughed. See what his face does. A good one'll get in the car and go buy noodles.
+DESIRE (dry; look=cam; act=shrug): And if he doesn't, well. Next time you label it, put my name on it.

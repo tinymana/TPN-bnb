@@ -1,0 +1,12 @@
+kind: flags
+title: Texting edition
+panel f = flags | In the messages | red: K. | green: Saw this and thought of you | red: You up? | maybe: Seven voice notes in a row | green: I can't talk now, I'll call you at eight, and the phone rings at eight
+DESIRE (excited; look=cam; act=hair): Flags out, phones out. Let's look at what they're sending you.
+* show f full
+DESIRE (dry; look=card): K. Just the letter. Red. They had the whole alphabet, and they picked the one that sounds like a door.
+DESIRE (warm; look=card): Saw this and thought of you. Green. I don't care what it's a picture of. It could be a potato.
+DESIRE (dry; look=card): You up? Red. At one in the morning. Sugar, I'm a grown woman. I'm not up. I'm asleep, or I'm on fire.
+DESIRE (disbelief; look=card): Seven voice notes in a row. Maybe. It's either love or a podcast.
+DESIRE (warm; look=card): And this one. I can't talk now, I'll call you at eight. And at eight o'clock, the phone rings. Green. That's the sexiest thing on this whole list. It's a man who can tell time.
+* hide
+DESIRE (warm; look=cam): That's your homework. Find one who calls at eight.

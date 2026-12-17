@@ -1,0 +1,13 @@
+kind: dish
+title: Everybody's got a pancake
+source: Wikipedia: Pancake | https://en.wikipedia.org/wiki/Pancake
+source: Wikipedia: Injera | https://en.wikipedia.org/wiki/Injera
+source: Wikipedia: Dosa (food) | https://en.wikipedia.org/wiki/Dosa_(food)
+panel c = card | Pancakes of the world | Ethiopia and Eritrea: Injera, made with teff | South India: Dosa, rice and lentils | Russia: Blini | Japan: Okonomiyaki, with cabbage | France: Crêpes | Korea: Jeon
+DESIRE (excited; look=cam): I want to tell you about the most popular idea anybody ever had. Take some batter. Put it on something hot. Flat.
+* show c
+DESIRE (warm; look=card): Ethiopia and Eritrea, it's injera. It's sour, and it's soft, and it's the plate and the spoon. South India, it's dosa, made from rice and lentils, and it's as thin as a secret.
+DESIRE (warm; look=card): Russia's got blini. France has got crêpes. Japan's got okonomiyaki, and it's full of cabbage, and it shouldn't work, and it's wonderful. Korea's got jeon, and they eat it when it rains.
+* hide
+DESIRE (plain; look=cam; act=gesture): Nobody called a meeting. Every grandmother on this earth looked at a hot stone and some flour, and they all went, hmm.
+DESIRE (tender; look=cam): So when you feel like nobody in the world understands you, you make a pancake. There's somebody on every continent doing the same thing this morning. Well. I can't vouch for Antarctica. But I bet they've got a box of mix.

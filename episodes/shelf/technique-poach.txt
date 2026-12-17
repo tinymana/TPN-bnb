@@ -1,0 +1,15 @@
+kind: technique
+title: A poached egg, without the panic
+panel a = step | 1 | Barely a bubble | A deep pan of water, just under a simmer. Small bubbles on the bottom, calm on top. |  | Low
+panel b = step | 2 | Strain it | Crack the egg into a fine sieve for a few seconds. The watery white drips off. Tip it into a cup.
+panel c = step | 3 | Slide it in | Lower the cup to the water and let it slip. | 3 to 4 min | Low | White is firm
+DESIRE (warm; look=cam): People are scared of poached eggs. People who've been through divorces. People who've raised teenagers. They see a poached egg and they go to pieces.
+* show a
+DESIRE (plain; look=card): It's water, and it's an egg. First, the water. You don't want it boiling. A boil will tear it apart. Little bubbles on the bottom, nothing on top. Calm. Act natural.
+* show b
+DESIRE (whisper; look=card): Now here's the thing nobody told me till I was forty. Crack it into a sieve. Just for a few seconds. The thin, watery part drips away, and that's the part that makes all the rags. What's left holds together beautifully.
+* show c
+DESIRE (plain; look=card; act=pour): Then into a cup, and the cup goes right down to the water. You don't drop it from a height. You lower it in. Three minutes. Four, if you like it firmer.
+* hide
+DESIRE (dry; look=cam): No vinegar. No whirlpool. I tried the whirlpool. I was dizzy, the egg was dizzy, nobody was happy.
+DESIRE (warm; look=cam): Lift it out, let it drain, put it on toast. And if it's a bit ragged, put something green on it. That's what parsley's for. That's what eyeliner's for.

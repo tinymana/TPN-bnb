@@ -1,0 +1,12 @@
+kind: date
+title: What to cook, by how it's going
+panel c = card | How's it going? | First time: Eggs and toast. You know it, they like it | Third date: Waffles. You own equipment now | A year: Whatever they had as a kid. Call their mother | After a fight: Pancakes. No speeches | Ten years: Let them cook. Say thank you out loud
+DESIRE (excited; look=cam): Somebody's coming over! What do you make? Depends how it's going. Let me consult the chart.
+* show c
+DESIRE (warm; look=card): First time, it's eggs and toast. Nothing with a French name. You're not auditioning. You're having breakfast.
+DESIRE (plain; look=card): Third date, you can do waffles. A waffle iron says, I have a cupboard, and I've thought about the future.
+DESIRE (tender; look=card): A year in, you find out what they ate when they were little. You call their mother. You make that. You won't get it right. Doesn't matter. They'll have to go stand in the hall for a minute.
+DESIRE (dry; look=card): After a fight, pancakes, and you keep your mouth shut.
+DESIRE (warm; look=card): And ten years in, you let them cook, and it won't be how you'd have done it, and you say thank you. Out loud. With your mouth. People stop saying it, and that's when it starts to go.
+* hide
+DESIRE (warm; look=cam; act=kiss): That's the whole menu. Everything else is garnish.

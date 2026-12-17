@@ -1,0 +1,12 @@
+kind: letters
+title: I still have his sweatshirt
+panel l = letter | It has been a year. I'm fine. I'm seeing someone nice. But I still sleep in my ex's sweatshirt. It's a really good sweatshirt. What does that mean? | Cozy in Chattanooga | A letter written for the show
+* show l
+DESIRE (warm; look=card): It has been a year. I'm fine. I'm seeing someone nice. But I still sleep in my ex's sweatshirt. It's a really good sweatshirt. What does that mean? Signed, Cozy, in Chattanooga.
+* hide
+* beat .7
+DESIRE (plain; look=cam): Does it smell of him?
+* beat 1
+DESIRE (warm; look=cam): If it smells of him, and that's why, then you've still got one foot in that house. Wash it. Wash it hot, and see if you still want it.
+DESIRE (dry; look=cam): If you washed it fifty times, and it's just soft, and it's got that hole for your thumb? Then that's not his sweatshirt, honey. That's custody. You won.
+DESIRE (tender; look=cam): You don't have to burn everything to be over it. I've got Walt's ketchup, and I've got Ray's record player, and I make a very nice salad in a bowl that Gerald labeled, bowl. They were there. I was there too. I'm keeping some of it.

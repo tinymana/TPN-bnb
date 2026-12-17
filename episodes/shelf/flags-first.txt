@@ -1,0 +1,12 @@
+kind: flags
+title: First date edition
+panel f = flags | First date edition | green: He asked the waiter's name, and used it | red: He says every one of his exes was crazy | maybe: He ordered for you, and it was good | red: He's forty minutes late and tells you about traffic for thirty | green: She says, text me when you're home
+DESIRE (excited; look=cam): It's time to get the flags out! You at home, you're playing too. Say it out loud. The neighbors already know you.
+* show f full
+DESIRE (plain; look=card): He asked the waiter's name, and then he used it. Green. That's how he'll talk to you in ten years, when you're the one bringing the plate.
+DESIRE (dry; look=card): He says every one of his exes was crazy. Red. All of them? Honey, who's the one thing they've got in common?
+DESIRE (plain; look=card): He ordered for you, and it was good. I'm giving that a maybe. It's a lovely trick once. The second time, you ask where the menu went.
+DESIRE (dry; look=card): He's forty minutes late, and he tells you about the traffic for thirty. Red. That's seventy minutes about a road.
+DESIRE (warm; look=card): And she says, text me when you're home. Green. Green, green, green. That's the whole thing, right there. That's all anybody wants.
+* hide
+DESIRE (warm; look=cam; act=kiss): How'd you do? If you got them all, you've been hurt properly, and I'm proud of you.

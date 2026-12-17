@@ -1,0 +1,13 @@
+kind: letters
+title: She can't cook, and she's proud
+panel l = letter | My girlfriend made me dinner for our anniversary. It was chicken and it was pink. I ate it because I love her. I was ill for two days. What do I say? | Pale in Pittsburgh | A letter written for the show
+DESIRE (dry; look=cam; act=fan): I had to sit down for this one.
+* show l
+DESIRE (plain; look=card): My girlfriend made me dinner for our anniversary. It was chicken, and it was pink. I ate it because I love her. I was ill for two days. What do I say? Signed, Pale in Pittsburgh.
+* hide
+DESIRE (disbelief; look=cam): You ate pink chicken for love.
+* beat 1.2
+DESIRE (stern; look=cam; act=chop): Never. Never do that. Romance stops at a hundred and sixty-five degrees. You put a thermometer in the thick part of that bird, and if it doesn't say one sixty-five, nobody's having an anniversary.
+DESIRE (warm; look=cam): Now, how to tell her. You don't say, you poisoned me. You say, I bought us a thermometer. And you cook the next one together, side by side, and you let her hold it.
+DESIRE (tender; look=cam): She made you dinner. She was nervous, and she didn't check, and she didn't check because she was nervous. That's sweet. It's dangerous, and it's sweet.
+DESIRE (dry; look=cam): Most of my marriages were that.

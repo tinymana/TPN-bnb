@@ -1,0 +1,12 @@
+kind: letters
+title: First date, my place
+panel l = letter | I invited someone over for breakfast. I have never cooked for anybody. I own a pan and a lot of confidence. | Optimistic in Omaha | A letter written for the show
+DESIRE (warm; look=cam): Now here's some good news for once.
+* show l
+DESIRE (plain; look=card): I invited someone over for breakfast. I have never cooked for anybody. I own a pan, and a lot of confidence. Signed, Optimistic in Omaha.
+* hide
+DESIRE (laugh; look=cam): A pan and confidence! I've seen marriages start with less. I've started them.
+DESIRE (plain; look=cam; act=count): Three rules. One. Ask what they can't eat. Before they come. It's polite, it's sensible, and it might keep you out of an ambulance.
+DESIRE (plain; look=cam; act=count): Two. You make one thing. Eggs. You practice it twice this week, by yourself, with the radio on. You don't try something new on the day. The day's already new.
+DESIRE (plain; look=cam; act=count): Three. Clean the bathroom. I shouldn't have to say it. I'm saying it.
+DESIRE (warm; look=cam): And when it goes a bit wrong, because it will, you laugh. You don't apologize six times. Nobody ever fell for a perfect omelet. They fall for the person who dropped one and said, well, that one's mine.

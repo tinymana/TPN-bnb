@@ -1,0 +1,15 @@
+kind: letters
+title: He took the good blender
+panel l = letter | My boyfriend of two years says he needs space. He has moved into the spare room and taken the good blender with him. Is it over? | Frappéd in Fresno | A letter written for the show
+* sfx ding
+DESIRE (warm; look=cam): Dear Lady Desire. Let's see who's crying in their coffee.
+* show l
+DESIRE (plain; look=card): My boyfriend of two years says he needs space. He has moved into the spare room and taken the good blender with him. Is it over? Signed, Frappéd in Fresno.
+* beat 1.2
+* hide
+DESIRE (dry; look=cam): He took the good blender.
+DESIRE (tender; look=cam; act=lean): Sugar, a man who needs space takes a pillow. He takes a book. He doesn't take an appliance.
+DESIRE (warm; look=cam; act=gesture): Now, he may really need some quiet. People do. So you don't guess, and you don't go through his phone. You knock on that door, in daylight, with your shoes on, and you ask him one question. What are we doing, and by when?
+DESIRE (plain; look=cam): Not what's wrong. Not do you love me. What are we doing. By when. If he's got an answer, you two can work with it. If he hasn't got one by Sunday, then you've got your answer.
+DESIRE (dry; look=cam; act=shrug): And either way, you get the blender back.
+DESIRE (warm; look=cam): Make yourself something smooth. I've got you.

@@ -1,0 +1,11 @@
+kind: morning
+title: How to say sorry before nine
+panel c = card | A good sorry | Say what you did: Not what they felt | No but: It eats everything before it | Say what changes: One thing. A small one | Then hush: Let them have a minute
+DESIRE (plain; look=cam): Let's do something hard before nine. Let's say sorry to somebody.
+* show c
+DESIRE (plain; look=card): You say what you did. I was short with you. I forgot, and I'd promised. You don't say, I'm sorry you were upset. That isn't an apology. That's a weather report.
+DESIRE (stern; look=card): You don't say but. Nothing lives on the other side of a but. I'm sorry, but. Stop. Go back. Take the but off.
+DESIRE (plain; look=card): You say one thing that's going to be different. One. Keep it small enough to carry.
+DESIRE (warm; look=card): And then you hush. They don't owe you, that's okay. They might not be ready. You've put it down on the table. They can pick it up when their hands are free.
+* hide
+DESIRE (warm; look=cam): It's four sentences. It takes less time than an egg. And it's a whole lot harder to flip.

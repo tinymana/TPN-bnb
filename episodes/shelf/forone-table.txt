@@ -1,0 +1,10 @@
+kind: forone
+title: Set the table anyway
+DESIRE (warm; look=cam): This one's for anybody who's eating by themselves this morning.
+DESIRE (plain; look=cam): I want to ask you something, and I want you to be honest. Are you standing up? Are you at the counter? Are you eating it out of the pan, over the sink, like a raccoon?
+DESIRE (dry; look=cam): I've done it. I've been the raccoon.
+DESIRE (tender; look=cam; act=gesture): When I was on my own the first time, I ate like that for a month. And one night I got out a plate. A real one. And a glass. And I put a napkin on my lap, and I sat down, and I felt like the biggest fool in the state of Nevada.
+* beat .9
+DESIRE (warm; look=cam): And then I didn't. I sat there, and I thought, well, somebody went to some trouble here. Somebody thought I was worth a napkin.
+DESIRE (tender; look=cam): It was me. I was the somebody.
+DESIRE (warm; look=cam; act=nod): So get the plate down, sugar. The good one. You aren't saving it for company. You are the company.

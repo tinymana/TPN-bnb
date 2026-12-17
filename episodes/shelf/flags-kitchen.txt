@@ -1,0 +1,12 @@
+kind: flags
+title: Kitchen edition
+panel f = flags | In their kitchen | green: There's a lemon | red: The smoke alarm has no battery in it | maybe: He owns one fork | red: Everything in the fridge is a sauce | green: A pan that's older than they are
+DESIRE (warm; look=cam; act=lean): You want to know who somebody is? Go in their kitchen, and don't say anything. Just look. Flags out.
+* show f full
+DESIRE (plain; look=card): There's a lemon. Green. Nobody who's given up owns a lemon.
+DESIRE (stern; look=card): There's a smoke alarm with no battery in it. Red. That's not quirky. Go and buy him a battery, and then decide.
+DESIRE (dry; look=card): He owns one fork. Maybe. It might be sad. It might be a very clean man. Ask about the fork.
+DESIRE (disbelief; look=card): Everything in the fridge is a sauce. Red. What are you putting it on, sir? What is it for?
+DESIRE (tender; look=card): And there's a pan in there older than they are. Green. Somebody gave them that. Somebody taught them how to look after a thing.
+* hide
+DESIRE (dry; look=cam): I looked in my own this morning. Three lemons, and eleven sauces. Make of that what you will.

@@ -1,0 +1,13 @@
+kind: dish
+title: The croissant has a secret
+source: Wikipedia: Croissant | https://en.wikipedia.org/wiki/Croissant
+source: Wikipedia: Kipferl | https://en.wikipedia.org/wiki/Kipferl
+panel c = card | The croissant | Grandmother: The kipferl, a crescent roll from Austria | Moved to: Paris, with a Viennese bakery, about 1838 | Got its layers: In France, around 1900 | The siege story: Lovely. No good evidence for it
+DESIRE (whisper; look=cam; act=lean): Come here. I've got gossip. It's about the croissant.
+* show c
+DESIRE (dry; look=card): It's Austrian.
+DESIRE (plain; look=card): There was a roll in Vienna called a kipferl, shaped like a moon. And around eighteen thirty-eight, an Austrian opened a Viennese bakery in Paris, and the Parisians lost their minds.
+DESIRE (plain; look=card): But the flaky part? All those layers? That came later, in France. So it's got an Austrian mother, and it was raised in Paris, and that's why it's like that.
+DESIRE (dry; look=card): Now somebody's going to tell you a story about a siege, and the bakers hearing an army tunneling in the night. It's a beautiful story. There's no good evidence for it. I've been told a lot of beautiful stories by men holding pastry.
+* hide
+DESIRE (warm; look=cam): It left home, and it turned into itself. I won't have a word said against it.

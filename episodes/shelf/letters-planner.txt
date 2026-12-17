@@ -1,0 +1,11 @@
+kind: letters
+title: He never plans anything
+panel l = letter | He says I don't mind, whatever you want. For dinner. For Saturday. For my birthday. I have planned every single thing for three years. I am so tired of what I want. | Undecided in Duluth | A letter written for the show
+DESIRE (warm; look=cam): Who's next? Oh, this one's got a coffee ring on it. I already like her.
+* show l
+DESIRE (plain; look=card): He says, I don't mind, whatever you want. For dinner. For Saturday. For my birthday. I have planned every single thing for three years. I am so tired of what I want. Signed, Undecided, in Duluth.
+* hide
+DESIRE (dry; look=cam): Whatever you want. Doesn't that sound generous? It's a job. He's handed you a job, and wrapped it up like a present.
+DESIRE (plain; look=cam; act=gesture): Now, most of the time they don't know that. They think they're being easy. They think they're being sweet. So you tell him, I don't want to be in charge of Saturday. I'm giving you Saturday.
+DESIRE (stern; look=cam): And then you've got to let him have it. If he books bowling, you go bowling. You don't make a face. You don't have a backup plan in your purse.
+DESIRE (tender; look=cam): It's going to be a bit of a mess the first time, and you'll have a terrible hot dog, and you won't have decided one single thing all day. Honey, it's going to feel like a vacation.

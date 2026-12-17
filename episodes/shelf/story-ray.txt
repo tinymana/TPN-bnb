@@ -1,0 +1,10 @@
+kind: story
+title: Husband number two: Ray
+DESIRE (warm; look=cam): Let me tell you about Ray. Ray was number two. Ray could dance.
+DESIRE (excited; look=cam; act=gesture): Ray could dance like the floor owed him money. I met him on a Saturday, and I married him on a Thursday, and everybody said, what's the rush? And I said, have you seen him turn left?
+* beat .7
+DESIRE (dry; look=cam): You know what Ray couldn't do? Anything, on a Monday.
+DESIRE (plain; look=cam): There was always a thing about to happen with Ray. Next month. Next week. He had a cousin with a boat. I paid the rent, and I made the eggs, and I waited on that boat.
+DESIRE (tender; look=cam): And I don't regret it. I want to say that. I had three years of Saturdays. But you can't live on Saturdays, honey. They don't keep. You need somebody who's good on a Tuesday, when the sink's backed up and nobody's got any music on.
+DESIRE (warm; look=cam): So that's what I ask people now. Somebody says, I've met a man, he's wonderful. I say, that's lovely. What's he like on a Tuesday?
+DESIRE (dry; look=cam; act=shrug): He did send me a postcard, years later. It was a picture of a boat. Just the picture.

@@ -1,0 +1,11 @@
+kind: forone
+title: Cooking for one, the sensible way
+panel c = card | Cooking for one | Eggs: They already come in ones | Freeze bread in slices: Toast it from frozen | Cook once, eat twice: Cool it, then the fridge within 2 hours | Half a can: In a jar, never in the open can | Buy the small one: Cheaper per ounce is no bargain in the trash
+DESIRE (plain; look=cam): Everybody's recipes serve four. Four who? Who are these people? Let's talk about cooking for one.
+* show c
+DESIRE (warm; look=card): Eggs. God bless an egg. It comes in its own little serving. It isn't asking who else is coming.
+DESIRE (plain; look=card): Freeze your bread in slices. You can toast it right out of the freezer, and you'll never throw out half a loaf again and feel judged by it.
+DESIRE (plain; look=card): When you do cook something big, eat some, and put the rest away inside of two hours. That's tomorrow taken care of. That's you being nice to you, in advance.
+DESIRE (dry; look=card): And buy the small one. I know the big one's cheaper per ounce. It isn't cheaper if you bury it.
+* hide
+DESIRE (warm; look=cam): Cooking for one isn't half of something. It's a whole thing. It's just got better acoustics.

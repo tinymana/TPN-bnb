@@ -1,0 +1,14 @@
+kind: letters
+title: Eleven mugs
+panel l = letter | My husband is a good man. He is also incapable of seeing a dirty dish. There are eleven mugs on his nightstand. I have started dreaming about them. | Steeped in Seattle | A letter written for the show
+DESIRE (warm; look=cam): This one came in smelling of old tea.
+* show l
+DESIRE (plain; look=card): My husband is a good man. He is also incapable of seeing a dirty dish. There are eleven mugs on his nightstand. I have started dreaming about them. Signed, Steeped in Seattle.
+* beat 1
+DESIRE (disbelief; look=card): Eleven.
+* hide
+DESIRE (plain; look=cam; act=count): I'm going to tell you something about mugs. It's never mugs. It's who notices. You're tired of being the only one in the house with eyes.
+DESIRE (warm; look=cam): So don't tell him about the mugs. Tell him about the noticing. Say, I don't want help. Help means it's my job. I want you to own the dishes. All of it. The seeing, and the washing, and the running out of soap.
+DESIRE (dry; look=cam): And then, and this is the hard part, you leave them. You let it get to twelve. You let it get to fourteen.
+DESIRE (whisper; look=cam; act=lean): He will run out of mugs, honey. Nature is healing.
+DESIRE (warm; look=cam; act=nod): He's a good man, you said so first. Good men can learn where the sink is.

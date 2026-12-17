@@ -1,0 +1,12 @@
+kind: technique
+title: Know when the pan's ready
+panel c = card | How hot is that? | Low: Butter melts and just sits there | Medium: Butter foams. Eggs whisper | Medium-high: Oil ripples. Onions sizzle at once | High: A drop of water skitters and is gone | Too high: The oil smokes. Off the heat, open a window
+DESIRE (plain; look=cam; act=lean): Most of what goes wrong in a pan went wrong before you put anything in it. So let's learn to listen.
+* show c
+DESIRE (warm; look=card): Low. Butter melts, and it just lies there. That's for scrambled eggs and for patience.
+DESIRE (warm; look=card): Medium, the butter foams up. An egg goes in, and it whispers. If it screams, you're too hot.
+DESIRE (excited; look=card): Medium-high. The oil goes all ripply, like a road in summer. An onion goes in, and it talks right back.
+DESIRE (dry; look=card): High, you flick in one drop of water, and it runs across the pan and it's gone. I knew a man like that.
+DESIRE (stern; look=card): And if it's smoking, it's gone too far. Take it off. Open a window. And hear me now. If oil ever catches fire, you turn off the heat and you put a lid on it. You don't ever put water on it. Never water.
+* hide
+DESIRE (warm; look=cam): Nobody tells you this stuff. They say medium heat, like you were born knowing. You weren't. You learn it by standing there. That's how you learn most things about heat.

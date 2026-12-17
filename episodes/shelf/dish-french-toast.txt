@@ -1,0 +1,12 @@
+kind: dish
+title: Who made French toast first?
+source: Wikipedia: French toast | https://en.wikipedia.org/wiki/French_toast
+source: Apicius, De re coquinaria, translated by Joseph Vehling (Project Gutenberg) | https://www.gutenberg.org/ebooks/29728
+panel c = card | French toast | Rome: Bread soaked in milk, fried, with honey | France: Pain perdu, lost bread | Germany: Arme Ritter, poor knights | Spain: Torrijas, at Easter
+DESIRE (warm; look=cam): Sit down, I learned something. You know French toast? It isn't from France. Well. It is. But it isn't.
+* show c
+DESIRE (plain; look=card): There's a Roman cookbook, and it's been around for well over a thousand years. And in there, it says, take your white bread, take the crusts off, soak it in milk, fry it in oil, put honey on it. No egg yet. But that's it! That's my Tuesday!
+DESIRE (plain; look=card): The French call it pain perdu. Lost bread. Because the bread was lost, see, and you went and found it. The Germans call it poor knights. In Spain it's torrijas, and they make it for Easter.
+* hide
+DESIRE (warm; look=cam; act=gesture): So nobody invented it. Everybody did. Everywhere there was a hard old loaf and somebody who wasn't going to waste it, they came up with the same idea.
+DESIRE (tender; look=cam): Don't you love that? All over the world, for all that time, some tired person was standing in a kitchen, looking at something stale, thinking, I can do something with you.

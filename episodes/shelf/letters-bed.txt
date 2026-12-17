@@ -1,0 +1,11 @@
+kind: letters
+title: Breakfast in bed is a trap
+panel l = letter | She brings me breakfast in bed every Sunday. I hate it. There are crumbs in my sheets and the tray wobbles. She is so happy about it. Am I a monster? | Crumbed in Cleveland | A letter written for the show
+DESIRE (warm; look=cam): Not every letter's a tragedy. Some of them are just crumbs.
+* show l
+DESIRE (plain; look=card): She brings me breakfast in bed every Sunday. I hate it. There are crumbs in my sheets, and the tray wobbles. She is so happy about it. Am I a monster? Signed, Crumbed, in Cleveland.
+* hide
+DESIRE (laugh; look=cam): You're not a monster! Nobody likes it! Everybody's lying!
+DESIRE (warm; look=cam; act=gesture): You're balancing hot coffee on a duvet, and somebody who loves you is watching you chew. It's a hostage situation with toast.
+DESIRE (tender; look=cam): But listen. She isn't giving you breakfast. She's giving you Sunday. So you keep Sunday, and you move it eleven feet. Get up before her. Once. Lay the table. Put a flower in a glass.
+DESIRE (warm; look=cam): And you say, I wanted to sit across from you. That's all. I wanted to look at you. And there won't be a single crumb in that bed, and she'll tell her friends about it for a year.

@@ -1,0 +1,11 @@
+kind: burnt
+title: Too much salt
+panel s = card | Oversalted? | Soup or stew: Make it bigger. More of everything but the salt | Sauce: A spoon of cream, butter, or unsalted tomatoes | Eggs: Put them on plain toast, or in plain rice | The potato trick: It doesn't pull out salt. It just makes a salty potato
+DESIRE (disbelief; look=cam; act=taste): Oh. Oh, no. Oh, that's the sea.
+DESIRE (warm; look=cam): You put too much salt in. Everybody does it. You were talking. You were thinking about him. The lid came off the shaker. Let's go.
+* show s
+DESIRE (plain; look=card): If it's soup, you make it bigger. More water, more vegetables, more everything, and nothing with salt in. If it's a sauce, a little cream or butter will take the edge off.
+DESIRE (dry; look=card): And people will tell you, put a potato in it. It doesn't pull the salt out. All it does is soak up some of the soup, and now you've got a salty potato, and you've still got a problem.
+* hide
+DESIRE (plain; look=cam): You can't take salt out. That's the truth of it. You can only add enough of everything else that it doesn't run the place.
+DESIRE (tender; look=cam; act=pearls): I've thought about that a lot. You said something you can't take back? You can't take it back. You go and add a whole lot of good to it. It takes a while. It's still the only way.

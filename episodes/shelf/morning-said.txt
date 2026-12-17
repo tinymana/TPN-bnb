@@ -1,0 +1,9 @@
+kind: morning
+title: When you said too much
+DESIRE (dry; look=cam; act=fan): So you said too much last night.
+* beat 1.1
+DESIRE (plain; look=cam): You told the story. The long one. You saw their faces, and you kept going. And now it's morning, and you're lying there, and it's playing over and over, and it's in color.
+DESIRE (warm; look=cam): I want to tell you something about what other people remember. They don't. They went home and lay down, and they started worrying about what they said.
+DESIRE (tender; look=cam): Nobody's sitting up in bed thinking about you, baby. Isn't that terrible? And isn't it wonderful?
+DESIRE (warm; look=cam; act=nod): If you hurt somebody, you call them, and you say sorry, and you keep it short. If you were only loud, and a bit much, and you cried at the toast, then you were just at a party. That's what they're for.
+DESIRE (warm; look=cam; act=kiss): Now drink your water. Both glasses.

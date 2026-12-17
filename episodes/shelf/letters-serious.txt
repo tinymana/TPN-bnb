@@ -1,0 +1,12 @@
+kind: letters
+title: When it isn't a rough patch
+panel l = letter | He's lovely most of the time. But I have started checking what mood he's in before I speak. I'm careful now. My friends say I've gone quiet. | Quiet, Somewhere | A letter written for the show
+DESIRE (tender; look=cam): I'm going to put the spoon down for this one.
+* show l
+DESIRE (tender; look=card): He's lovely most of the time. But I have started checking what mood he's in before I speak. I'm careful now. My friends say I've gone quiet. Signed, Quiet, Somewhere.
+* hide
+* beat 1.2
+DESIRE (grave; look=cam): Sugar, I make a lot of jokes. This isn't one.
+DESIRE (tender; look=cam): You shouldn't have to check the weather in your own kitchen. If you're afraid of how somebody's going to be, that isn't a rough patch. That isn't something you fix by cooking better, or talking softer.
+DESIRE (tender; look=cam): You told me, and that was brave. Now tell somebody who can stand next to you. A friend who's noticed. Your doctor. There are people whose whole job is this, and they'll talk to you without making you decide anything. In the United States that's the National Domestic Violence Hotline, and most places have one of their own.
+DESIRE (tender; look=cam; act=lean): Call from a phone he doesn't look at. And your friends are right, honey. They miss your noise. So do I.
