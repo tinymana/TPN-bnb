@@ -34,7 +34,7 @@ Make a file called `episodes/mine/recipes.txt` and write it the way `show/data/r
 
 - 33 original recipes, written in cups and grams, with allergens
 - 16 letters, 5 rounds of Red Flag, Green Flag, and 22 more talks, rescues, lessons and stories about her four husbands
-- That's about 80 minutes with nothing repeated. With a Claude key she gets up to 20 new parts a day, for at most $1 a day
+- That's about 80 minutes with nothing repeated. New episodes are written in the Claude app and arrive with updates. The Claude key is only for answering viewers, with Haiku, for at most 25 cents a day
 - Viewers ask her things with `!ask` in the YouTube chat
 
 ## The rules it never breaks
