@@ -1,7 +1,7 @@
 {
 "show/__init__.py": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
 "show/dashboard.html": "668fba5d10cc624997beae6fe4b9b367d8eb101a",
-"show/engine.py": "25cd216a80327a2a3c0b80fbe09a9771eef5e19d",
+"show/engine.py": "f9eb249012da7f670ddd47359007aea4c70ded66",
 "show/lines.py": "3ed684f67657a64e48cf50e67230dacb5aeac752",
 "show/memory.py": "ee5ed7646e70342ab63cdf3907f82aba2444f8b7",
 "show/program.py": "434a9407dee5d2eac6debb63dced295edf4705e3",
@@ -9,7 +9,7 @@
 "show/server.py": "c7f1c348aa5267ed071223cd2933b43332418ef6",
 "show/settings.py": "fff6493891d9eff5b9902bea357088d08ffd3232",
 "show/viewers.py": "ecf50e837398de57c7b46e0298814d5b7c661906",
-"show/voice.py": "3d7540e70989cb1d42c60372735bb555a3b8e10b",
+"show/voice.py": "7f42807aadbee54648880cdac354e2a60e82e43e",
 "show/voice_worker.py": "ecdff08cc4ea2e42373fd9f2611209df01ed0552",
 "show/writer.py": "92aeb617459f1c4f346f1e31a385aec011a47218",
 "show/bible/check.md": "d4b71a8418b1118b2790477fa1cbd4dd16aaa99f",
